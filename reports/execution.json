@@ -1,0 +1,38 @@
+{
+  "python": "3.11.5",
+  "system": "Windows",
+  "fresh_kernel": true,
+  "notebooks": [
+    {
+      "name": "01_Semantic_Access.ipynb",
+      "code_cells": 6,
+      "seconds": 4.936201700009406,
+      "error_outputs": 0
+    },
+    {
+      "name": "02_Calibration_and_Measurement.ipynb",
+      "code_cells": 10,
+      "seconds": 4.2553241001442075,
+      "error_outputs": 0
+    },
+    {
+      "name": "03_Resolution_and_Recovery.ipynb",
+      "code_cells": 12,
+      "seconds": 6.740348199848086,
+      "error_outputs": 0
+    },
+    {
+      "name": "04_Continued_Consultation.ipynb",
+      "code_cells": 8,
+      "seconds": 4.22520300000906,
+      "error_outputs": 0
+    },
+    {
+      "name": "05_Analytic_and_Mechanism_Constructions.ipynb",
+      "code_cells": 9,
+      "seconds": 4.848262100014836,
+      "error_outputs": 0
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,4841 @@
+{
+  "suites": [
+    {
+      "section": "Semantic access and retained distinctions",
+      "record_count": 17,
+      "failure_count": 0,
+      "records": [
+        {
+          "name": "Equal complete-history construction on declared grid",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [
+            501
+          ],
+          "expected_shape": [
+            501
+          ],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 6.661338147750939e-16,
+          "passed": true,
+          "actual": {
+            "shape": [
+              501
+            ],
+            "finite": true
+          },
+          "expected": {
+            "shape": [
+              501
+            ],
+            "finite": true
+          }
+        },
+        {
+          "name": "Equal flux",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [
+            501
+          ],
+          "expected_shape": [
+            501
+          ],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 3.3306690738754696e-16,
+          "passed": true,
+          "actual": {
+            "shape": [
+              501
+            ],
+            "finite": true
+          },
+          "expected": {
+            "shape": [
+              501
+            ],
+            "finite": true
+          }
+        },
+        {
+          "name": "Exact animal probabilities",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Direct Gibbs versus exact arithmetic",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [
+            2
+          ],
+          "expected_shape": [
+            2
+          ],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": [
+            0.75,
+            0.65
+          ],
+          "expected": [
+            0.75,
+            0.65
+          ]
+        },
+        {
+          "name": "Grouped cost masses recover depth 0.3",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [
+            501
+          ],
+          "expected_shape": [
+            501
+          ],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 8.881784197001252e-16,
+          "passed": true,
+          "actual": {
+            "shape": [
+              501
+            ],
+            "finite": true
+          },
+          "expected": {
+            "shape": [
+              501
+            ],
+            "finite": true
+          }
+        },
+        {
+          "name": "Flux quadrature recovers depth 0.3",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 1.2126348765833013,
+          "expected": 1.2126348765833013
+        },
+        {
+          "name": "Grouped cost masses recover depth 0.1",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [
+            501
+          ],
+          "expected_shape": [
+            501
+          ],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 8.881784197001252e-16,
+          "passed": true,
+          "actual": {
+            "shape": [
+              501
+            ],
+            "finite": true
+          },
+          "expected": {
+            "shape": [
+              501
+            ],
+            "finite": true
+          }
+        },
+        {
+          "name": "Flux quadrature recovers depth 0.1",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 1.2126348765833013,
+          "expected": 1.2126348765833013
+        },
+        {
+          "name": "Affirmative whole-level target",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Distinct costs remove exact mixed levels",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Word-multiset collision",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Direction bit repair",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Closure derivative check 0.3",
+          "domain": "Declared example",
+          "tolerance": 2e-09,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 2.142966359919285e-11,
+          "passed": true,
+          "actual": 0.21999999997857064,
+          "expected": 0.2200000000000003
+        },
+        {
+          "name": "Closure derivative check 0.1",
+          "domain": "Declared example",
+          "tolerance": 2e-09,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 3.273192827890625e-11,
+          "passed": true,
+          "actual": 0.019999999967268423,
+          "expected": 0.02000000000000035
+        },
+        {
+          "name": "Actual animal rates",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [
+            2
+          ],
+          "expected_shape": [
+            2
+          ],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 3.5041414214731503e-16,
+          "passed": true,
+          "actual": [
+            0.2200000000000003,
+            0.02000000000000035
+          ],
+          "expected": [
+            0.22,
+            0.02
+          ]
+        },
+        {
+          "name": "Fields agree on one path",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [
+            501
+          ],
+          "expected_shape": [
+            501
+          ],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": {
+            "shape": [
+              501
+            ],
+            "finite": true
+          },
+          "expected": {
+            "shape": [
+              501
+            ],
+            "finite": true
+          }
+        },
+        {
+          "name": "Fields differ off observed path",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "section": "Calibration and measurement design",
+      "record_count": 64,
+      "failure_count": 0,
+      "records": [
+        {
+          "name": "Exact rational calibration versus normalized inverse",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [
+            2
+          ],
+          "expected_shape": [
+            2
+          ],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 4.3021142204224816e-16,
+          "passed": true,
+          "actual": [
+            0.2999999999999999,
+            0.10000000000000044
+          ],
+          "expected": [
+            0.3,
+            0.1
+          ]
+        },
+        {
+          "name": "Recovered trajectory versus candidate Gibbs",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [
+            601
+          ],
+          "expected_shape": [
+            601
+          ],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 4.440892098500626e-16,
+          "passed": true,
+          "actual": {
+            "shape": [
+              601
+            ],
+            "finite": true
+          },
+          "expected": {
+            "shape": [
+              601
+            ],
+            "finite": true
+          }
+        },
+        {
+          "name": "One-query ambiguity preserves answer",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 0.3999999999999999,
+          "expected": 0.3999999999999999
+        },
+        {
+          "name": "Error-box inversion remains feasible (-1, -1)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Error-box inversion remains feasible (-1, 1)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Error-box inversion remains feasible (1, -1)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Error-box inversion remains feasible (1, 1)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Sharp linear probability-error bound",
+          "domain": "Declared example",
+          "tolerance": 2e-15,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 2.677979366039196e-17,
+          "passed": true,
+          "actual": 0.00024281311625212664,
+          "expected": 0.00024281311625215342
+        },
+        {
+          "name": "Timing optimum (0.05, 0.5, 0)",
+          "domain": "Declared example",
+          "tolerance": 2e-10,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 0.021489301460718042,
+          "expected": 0.021489301460718042
+        },
+        {
+          "name": "Timing optimum (0.05, 0.5, 0.01)",
+          "domain": "Declared example",
+          "tolerance": 2e-10,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 0.03690424228608602,
+          "expected": 0.03690424228608602
+        },
+        {
+          "name": "Timing optimum (0.05, 0.5, 0.04)",
+          "domain": "Declared example",
+          "tolerance": 2e-10,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 0.08314906476218997,
+          "expected": 0.08314906476218997
+        },
+        {
+          "name": "Timing optimum (0.05, 2, 0)",
+          "domain": "Declared example",
+          "tolerance": 2e-10,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 3.469446951953614e-18,
+          "passed": true,
+          "actual": 0.010222135954999581,
+          "expected": 0.010222135954999578
+        },
+        {
+          "name": "Timing optimum (0.05, 2, 0.01)",
+          "domain": "Declared example",
+          "tolerance": 2e-10,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 1.734723475976807e-18,
+          "passed": true,
+          "actual": 0.01207455532033676,
+          "expected": 0.012074555320336758
+        },
+        {
+          "name": "Timing optimum (0.05, 2, 0.04)",
+          "domain": "Declared example",
+          "tolerance": 2e-10,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 0.01677041018694861,
+          "expected": 0.01677041018694861
+        },
+        {
+          "name": "Timing optimum (0.05, 8, 0)",
+          "domain": "Declared example",
+          "tolerance": 2e-10,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 1.734723475976807e-18,
+          "passed": true,
+          "actual": 0.010222135954999581,
+          "expected": 0.01022213595499958
+        },
+        {
+          "name": "Timing optimum (0.05, 8, 0.01)",
+          "domain": "Declared example",
+          "tolerance": 2e-10,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 1.734723475976807e-18,
+          "passed": true,
+          "actual": 0.01207455532033676,
+          "expected": 0.012074555320336761
+        },
+        {
+          "name": "Timing optimum (0.05, 8, 0.04)",
+          "domain": "Declared example",
+          "tolerance": 2e-10,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 3.469446951953614e-18,
+          "passed": true,
+          "actual": 0.01575,
+          "expected": 0.015750000000000004
+        },
+        {
+          "name": "Timing optimum (0.2, 0.5, 0)",
+          "domain": "Declared example",
+          "tolerance": 2e-10,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 0.024712383366768235,
+          "expected": 0.024712383366768235
+        },
+        {
+          "name": "Timing optimum (0.2, 0.5, 0.01)",
+          "domain": "Declared example",
+          "tolerance": 2e-10,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 0.040127324192136216,
+          "expected": 0.040127324192136216
+        },
+        {
+          "name": "Timing optimum (0.2, 0.5, 0.04)",
+          "domain": "Declared example",
+          "tolerance": 2e-10,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 0.08637214666824015,
+          "expected": 0.08637214666824015
+        },
+        {
+          "name": "Timing optimum (0.2, 2, 0)",
+          "domain": "Declared example",
+          "tolerance": 2e-10,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 3.469446951953614e-18,
+          "passed": true,
+          "actual": 0.016944271909999163,
+          "expected": 0.01694427190999916
+        },
+        {
+          "name": "Timing optimum (0.2, 2, 0.01)",
+          "domain": "Declared example",
+          "tolerance": 2e-10,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 3.469446951953614e-18,
+          "passed": true,
+          "actual": 0.020649110640673516,
+          "expected": 0.02064911064067352
+        },
+        {
+          "name": "Timing optimum (0.2, 2, 0.04)",
+          "domain": "Declared example",
+          "tolerance": 2e-10,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 3.469446951953614e-18,
+          "passed": true,
+          "actual": 0.028000000000000004,
+          "expected": 0.028000000000000008
+        },
+        {
+          "name": "Timing optimum (0.2, 8, 0)",
+          "domain": "Declared example",
+          "tolerance": 2e-10,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 6.938893903907228e-18,
+          "passed": true,
+          "actual": 0.016944271909999163,
+          "expected": 0.016944271909999156
+        },
+        {
+          "name": "Timing optimum (0.2, 8, 0.01)",
+          "domain": "Declared example",
+          "tolerance": 2e-10,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 0.020649110640673516,
+          "expected": 0.020649110640673516
+        },
+        {
+          "name": "Timing optimum (0.2, 8, 0.04)",
+          "domain": "Declared example",
+          "tolerance": 2e-10,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 3.469446951953614e-18,
+          "passed": true,
+          "actual": 0.028000000000000004,
+          "expected": 0.028
+        },
+        {
+          "name": "Timing optimum (0.7, 0.5, 0)",
+          "domain": "Declared example",
+          "tolerance": 2e-10,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 0.03545598972026887,
+          "expected": 0.03545598972026887
+        },
+        {
+          "name": "Timing optimum (0.7, 0.5, 0.01)",
+          "domain": "Declared example",
+          "tolerance": 2e-10,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 0.05087093054563685,
+          "expected": 0.05087093054563685
+        },
+        {
+          "name": "Timing optimum (0.7, 0.5, 0.04)",
+          "domain": "Declared example",
+          "tolerance": 2e-10,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 0.0971157530217408,
+          "expected": 0.0971157530217408
+        },
+        {
+          "name": "Timing optimum (0.7, 2, 0)",
+          "domain": "Declared example",
+          "tolerance": 2e-10,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 6.938893903907228e-18,
+          "passed": true,
+          "actual": 0.03223320053068151,
+          "expected": 0.0322332005306815
+        },
+        {
+          "name": "Timing optimum (0.7, 2, 0.01)",
+          "domain": "Declared example",
+          "tolerance": 2e-10,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 6.938893903907228e-18,
+          "passed": true,
+          "actual": 0.03916431913239847,
+          "expected": 0.03916431913239846
+        },
+        {
+          "name": "Timing optimum (0.7, 2, 0.04)",
+          "domain": "Declared example",
+          "tolerance": 2e-10,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 0.05291657386773941,
+          "expected": 0.05291657386773941
+        },
+        {
+          "name": "Timing optimum (0.7, 8, 0)",
+          "domain": "Declared example",
+          "tolerance": 2e-10,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 0.03223320053068151,
+          "expected": 0.03223320053068151
+        },
+        {
+          "name": "Timing optimum (0.7, 8, 0.01)",
+          "domain": "Declared example",
+          "tolerance": 2e-10,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 1.3877787807814457e-17,
+          "passed": true,
+          "actual": 0.03916431913239847,
+          "expected": 0.039164319132398456
+        },
+        {
+          "name": "Timing optimum (0.7, 8, 0.04)",
+          "domain": "Declared example",
+          "tolerance": 2e-10,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 1.3877787807814457e-17,
+          "passed": true,
+          "actual": 0.05291657386773941,
+          "expected": 0.05291657386773942
+        },
+        {
+          "name": "Feasible interval minimax (0.1, 0.0)",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 0.0,
+          "expected": 0.0
+        },
+        {
+          "name": "Feasible interval minimax (0.1, 0.01)",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 9.71445146547012e-17,
+          "passed": true,
+          "actual": 0.1032936612839019,
+          "expected": 0.1032936612839018
+        },
+        {
+          "name": "Feasible interval minimax (0.1, 0.2)",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 0.2,
+          "expected": 0.2
+        },
+        {
+          "name": "Feasible interval minimax (np.float64(0.6931471805599453), 0.0)",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 0.0,
+          "expected": 0.0
+        },
+        {
+          "name": "Feasible interval minimax (np.float64(0.6931471805599453), 0.01)",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 1.734723475976807e-17,
+          "passed": true,
+          "actual": 0.020000000000000018,
+          "expected": 0.02
+        },
+        {
+          "name": "Feasible interval minimax (np.float64(0.6931471805599453), 0.2)",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 0.2,
+          "expected": 0.2
+        },
+        {
+          "name": "Feasible interval minimax (np.float64(1.1743590056195488), 0.0)",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 0.0,
+          "expected": 0.0
+        },
+        {
+          "name": "Feasible interval minimax (np.float64(1.1743590056195488), 0.01)",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 2.0816681711721685e-17,
+          "passed": true,
+          "actual": 0.016944271909999184,
+          "expected": 0.016944271909999163
+        },
+        {
+          "name": "Feasible interval minimax (np.float64(1.1743590056195488), 0.2)",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 0.2,
+          "expected": 0.2
+        },
+        {
+          "name": "Feasible interval minimax (3, 0.0)",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 0.0,
+          "expected": 0.0
+        },
+        {
+          "name": "Feasible interval minimax (3, 0.01)",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 4.163336342344337e-17,
+          "passed": true,
+          "actual": 0.04669503081128794,
+          "expected": 0.046695030811287896
+        },
+        {
+          "name": "Feasible interval minimax (3, 0.2)",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 0.2,
+          "expected": 0.2
+        },
+        {
+          "name": "Zero additional error selects finite horizon",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Both exact allow any positive sample",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Completion interval Exact response",
+          "domain": "Declared example",
+          "tolerance": 1e-14,
+          "actual_shape": [
+            2
+          ],
+          "expected_shape": [
+            2
+          ],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 1.1102230246251565e-16,
+          "passed": true,
+          "actual": [
+            0.7500000000000001,
+            0.8
+          ],
+          "expected": [
+            0.75,
+            0.8
+          ]
+        },
+        {
+          "name": "Response endpoint witness ('Exact response', 0.7500000000000001)",
+          "domain": "Declared example",
+          "tolerance": 1e-14,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 0.8,
+          "expected": 0.8
+        },
+        {
+          "name": "Response endpoint witness ('Exact response', 0.8)",
+          "domain": "Declared example",
+          "tolerance": 1e-14,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 0.8,
+          "expected": 0.8
+        },
+        {
+          "name": "Response monotonicity Exact response",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Response grid inside certified range Exact response",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Completion interval Response band",
+          "domain": "Declared example",
+          "tolerance": 1e-14,
+          "actual_shape": [
+            2
+          ],
+          "expected_shape": [
+            2
+          ],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 1.1102230246251565e-16,
+          "passed": true,
+          "actual": [
+            0.7250000000000001,
+            0.82
+          ],
+          "expected": [
+            0.725,
+            0.82
+          ]
+        },
+        {
+          "name": "Response endpoint witness ('Response band', 0.7250000000000001)",
+          "domain": "Declared example",
+          "tolerance": 1e-14,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 0.78,
+          "expected": 0.78
+        },
+        {
+          "name": "Response endpoint witness ('Response band', 0.82)",
+          "domain": "Declared example",
+          "tolerance": 1e-14,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 0.82,
+          "expected": 0.82
+        },
+        {
+          "name": "Response monotonicity Response band",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Response grid inside certified range Response band",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Completion interval Nondiscriminating",
+          "domain": "Declared example",
+          "tolerance": 1e-14,
+          "actual_shape": [
+            2
+          ],
+          "expected_shape": [
+            2
+          ],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": [
+            0.0,
+            1.0
+          ],
+          "expected": [
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "name": "Response endpoint witness ('Nondiscriminating', 0.0)",
+          "domain": "Declared example",
+          "tolerance": 1e-14,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 0.8,
+          "expected": 0.8
+        },
+        {
+          "name": "Response endpoint witness ('Nondiscriminating', 1.0)",
+          "domain": "Declared example",
+          "tolerance": 1e-14,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 0.8,
+          "expected": 0.8
+        },
+        {
+          "name": "Separated completion witnesses defeat .02 accuracy",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Incompatible constant response gives empty family",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "section": "Resolution and unstable recovery",
+      "record_count": 85,
+      "failure_count": 0,
+      "records": [
+        {
+          "name": "Near-cost certified tolerance",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Sampled near-cost gaps inside continuous bounds",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Stable gap versus direct depth (0.001, 2)",
+          "domain": "Declared example",
+          "tolerance": 3e-14,
+          "actual_shape": [
+            100001
+          ],
+          "expected_shape": [
+            100001
+          ],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 6.088879400678593e-16,
+          "passed": true,
+          "actual": {
+            "shape": [
+              100001
+            ],
+            "finite": true
+          },
+          "expected": {
+            "shape": [
+              100001
+            ],
+            "finite": true
+          }
+        },
+        {
+          "name": "Stable rate versus covariance (0.001, 2)",
+          "domain": "Declared example",
+          "tolerance": 3e-14,
+          "actual_shape": [
+            100001
+          ],
+          "expected_shape": [
+            100001
+          ],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 2.949029909160572e-16,
+          "passed": true,
+          "actual": {
+            "shape": [
+              100001
+            ],
+            "finite": true
+          },
+          "expected": {
+            "shape": [
+              100001
+            ],
+            "finite": true
+          }
+        },
+        {
+          "name": "Printed 100001-point depth maximum (0.001, 2)",
+          "domain": "Declared example",
+          "tolerance": 5.1e-07,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 3.2138466645598163e-07,
+          "passed": true,
+          "actual": 0.015998678615333543,
+          "expected": 0.015999
+        },
+        {
+          "name": "Uniform bounds contain sampled gaps (0.001, 2)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Stable gap versus direct depth (0.001, 4)",
+          "domain": "Declared example",
+          "tolerance": 3e-14,
+          "actual_shape": [
+            100001
+          ],
+          "expected_shape": [
+            100001
+          ],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 1.2212453270876722e-15,
+          "passed": true,
+          "actual": {
+            "shape": [
+              100001
+            ],
+            "finite": true
+          },
+          "expected": {
+            "shape": [
+              100001
+            ],
+            "finite": true
+          }
+        },
+        {
+          "name": "Stable rate versus covariance (0.001, 4)",
+          "domain": "Declared example",
+          "tolerance": 3e-14,
+          "actual_shape": [
+            100001
+          ],
+          "expected_shape": [
+            100001
+          ],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 4.996003610813204e-16,
+          "passed": true,
+          "actual": {
+            "shape": [
+              100001
+            ],
+            "finite": true
+          },
+          "expected": {
+            "shape": [
+              100001
+            ],
+            "finite": true
+          }
+        },
+        {
+          "name": "Printed 100001-point depth maximum (0.001, 4)",
+          "domain": "Declared example",
+          "tolerance": 5.1e-07,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 1.6978051947669215e-07,
+          "passed": true,
+          "actual": 0.2927581697805195,
+          "expected": 0.292758
+        },
+        {
+          "name": "Uniform bounds contain sampled gaps (0.001, 4)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Stable gap versus direct depth (0.001, 8)",
+          "domain": "Declared example",
+          "tolerance": 3e-14,
+          "actual_shape": [
+            100001
+          ],
+          "expected_shape": [
+            100001
+          ],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 6.217248937900877e-15,
+          "passed": true,
+          "actual": {
+            "shape": [
+              100001
+            ],
+            "finite": true
+          },
+          "expected": {
+            "shape": [
+              100001
+            ],
+            "finite": true
+          }
+        },
+        {
+          "name": "Stable rate versus covariance (0.001, 8)",
+          "domain": "Declared example",
+          "tolerance": 3e-14,
+          "actual_shape": [
+            100001
+          ],
+          "expected_shape": [
+            100001
+          ],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 2.4424906541753444e-15,
+          "passed": true,
+          "actual": {
+            "shape": [
+              100001
+            ],
+            "finite": true
+          },
+          "expected": {
+            "shape": [
+              100001
+            ],
+            "finite": true
+          }
+        },
+        {
+          "name": "Printed 100001-point depth maximum (0.001, 8)",
+          "domain": "Declared example",
+          "tolerance": 5.1e-07,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 2.617977346019984e-07,
+          "passed": true,
+          "actual": 4.912818738202265,
+          "expected": 4.912819
+        },
+        {
+          "name": "Uniform bounds contain sampled gaps (0.001, 8)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Stable gap versus direct depth (1e-06, 4)",
+          "domain": "Declared example",
+          "tolerance": 3e-14,
+          "actual_shape": [
+            100001
+          ],
+          "expected_shape": [
+            100001
+          ],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 9.699272635055323e-16,
+          "passed": true,
+          "actual": {
+            "shape": [
+              100001
+            ],
+            "finite": true
+          },
+          "expected": {
+            "shape": [
+              100001
+            ],
+            "finite": true
+          }
+        },
+        {
+          "name": "Stable rate versus covariance (1e-06, 4)",
+          "domain": "Declared example",
+          "tolerance": 3e-14,
+          "actual_shape": [
+            100001
+          ],
+          "expected_shape": [
+            100001
+          ],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 2.550111272321687e-16,
+          "passed": true,
+          "actual": {
+            "shape": [
+              100001
+            ],
+            "finite": true
+          },
+          "expected": {
+            "shape": [
+              100001
+            ],
+            "finite": true
+          }
+        },
+        {
+          "name": "Printed 100001-point depth maximum (1e-06, 4)",
+          "domain": "Declared example",
+          "tolerance": 5.1e-07,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 3.767694561551075e-07,
+          "passed": true,
+          "actual": 0.0003293767694561551,
+          "expected": 0.000329
+        },
+        {
+          "name": "Uniform bounds contain sampled gaps (1e-06, 4)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Stable gap versus direct depth (1e-06, 8)",
+          "domain": "Declared example",
+          "tolerance": 3e-14,
+          "actual_shape": [
+            100001
+          ],
+          "expected_shape": [
+            100001
+          ],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 1.824929096727601e-15,
+          "passed": true,
+          "actual": {
+            "shape": [
+              100001
+            ],
+            "finite": true
+          },
+          "expected": {
+            "shape": [
+              100001
+            ],
+            "finite": true
+          }
+        },
+        {
+          "name": "Stable rate versus covariance (1e-06, 8)",
+          "domain": "Declared example",
+          "tolerance": 3e-14,
+          "actual_shape": [
+            100001
+          ],
+          "expected_shape": [
+            100001
+          ],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 2.4366088573896105e-16,
+          "passed": true,
+          "actual": {
+            "shape": [
+              100001
+            ],
+            "finite": true
+          },
+          "expected": {
+            "shape": [
+              100001
+            ],
+            "finite": true
+          }
+        },
+        {
+          "name": "Printed 100001-point depth maximum (1e-06, 8)",
+          "domain": "Declared example",
+          "tolerance": 5.1e-07,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 4.389708128729741e-07,
+          "passed": true,
+          "actual": 0.04147056102918713,
+          "expected": 0.041471
+        },
+        {
+          "name": "Uniform bounds contain sampled gaps (1e-06, 8)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Stable gap versus direct depth (1e-06, 16)",
+          "domain": "Declared example",
+          "tolerance": 3e-14,
+          "actual_shape": [
+            100001
+          ],
+          "expected_shape": [
+            100001
+          ],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 1.7763568394002505e-14,
+          "passed": true,
+          "actual": {
+            "shape": [
+              100001
+            ],
+            "finite": true
+          },
+          "expected": {
+            "shape": [
+              100001
+            ],
+            "finite": true
+          }
+        },
+        {
+          "name": "Stable rate versus covariance (1e-06, 16)",
+          "domain": "Declared example",
+          "tolerance": 3e-14,
+          "actual_shape": [
+            100001
+          ],
+          "expected_shape": [
+            100001
+          ],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 5.10702591327572e-15,
+          "passed": true,
+          "actual": {
+            "shape": [
+              100001
+            ],
+            "finite": true
+          },
+          "expected": {
+            "shape": [
+              100001
+            ],
+            "finite": true
+          }
+        },
+        {
+          "name": "Printed 100001-point depth maximum (1e-06, 16)",
+          "domain": "Declared example",
+          "tolerance": 5.1e-07,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 1.8150145919548777e-07,
+          "passed": true,
+          "actual": 12.215300181501458,
+          "expected": 12.2153
+        },
+        {
+          "name": "Uniform bounds contain sampled gaps (1e-06, 16)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Joint-regime endpoint ratios approach one",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Sampled suprema approach the stronger asymptotic constant",
+          "domain": "20001 points at L=80; epsilon=exp(-L)/L^2; numerical illustration",
+          "tolerance": 0.02,
+          "actual_shape": [
+            2
+          ],
+          "expected_shape": [
+            2
+          ],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.012810449656068146,
+          "passed": true,
+          "actual": [
+            0.9871895503439319,
+            0.9993752928467229
+          ],
+          "expected": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "Horizon-bound ratios approach nine quarters",
+          "domain": "Same joint-regime grid; general limit proved in appendix",
+          "tolerance": 0.04,
+          "actual_shape": [
+            2
+          ],
+          "expected_shape": [
+            2
+          ],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0014064697265721016,
+          "passed": true,
+          "actual": [
+            2.2507075760940842,
+            2.251406469726572
+          ],
+          "expected": [
+            2.25,
+            2.25
+          ]
+        },
+        {
+          "name": "High precision stable endpoint (1e-06, 8)",
+          "domain": "Declared example",
+          "tolerance": 8.294112205837423e-14,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 1.3877787807814457e-17,
+          "passed": true,
+          "actual": 0.04147056102918713,
+          "expected": 0.041470561029187114
+        },
+        {
+          "name": "High precision stable endpoint (1e-100, 200)",
+          "domain": "Declared example",
+          "tolerance": 5.751875119427262e-23,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 2.649562899583917e-25,
+          "passed": true,
+          "actual": 2.875937559713605e-11,
+          "expected": 2.8759375597136315e-11
+        },
+        {
+          "name": "High precision stable endpoint (1e-300, 680)",
+          "domain": "Declared example",
+          "tolerance": 5.6775280570287323e-14,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 8.847089727481716e-16,
+          "passed": true,
+          "actual": 0.028387640285142776,
+          "expected": 0.02838764028514366
+        },
+        {
+          "name": "High precision stable endpoint (np.float64(5e-324), 700)",
+          "domain": "Declared example",
+          "tolerance": 1.4010678135749025e-28,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 7.518830502887769e-31,
+          "passed": true,
+          "actual": 7.005339067874437e-17,
+          "expected": 7.005339067874512e-17
+        },
+        {
+          "name": "Cluster bounds and matched initial probability",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Lagrange coefficients versus matrix inverse norm",
+          "domain": "Declared example",
+          "tolerance": 1e-12,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 1.7763568394002505e-15,
+          "passed": true,
+          "actual": 15.447164861226565,
+          "expected": 15.447164861226566
+        },
+        {
+          "name": "Revised worked certificate below .000321",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Revised certificate worked value",
+          "domain": "Declared example",
+          "tolerance": 5e-11,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 2.9956175452532097e-11,
+          "passed": true,
+          "actual": 0.00032040532995617545,
+          "expected": 0.0003204053
+        },
+        {
+          "name": "Separation envelope contains inverse norm",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Weighted mass inequality on positive grid",
+          "domain": "3888 mass-pair/target cases; four times; alpha=.1",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Nonzero affine calibration satisfies budget",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Independent affine error decomposition",
+          "domain": "Declared example",
+          "tolerance": 1e-14,
+          "actual_shape": [
+            2001
+          ],
+          "expected_shape": [
+            2001
+          ],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 7.658804146437603e-16,
+          "passed": true,
+          "actual": {
+            "shape": [
+              2001
+            ],
+            "finite": true
+          },
+          "expected": {
+            "shape": [
+              2001
+            ],
+            "finite": true
+          }
+        },
+        {
+          "name": "Whole-interval fit identity 2e-06",
+          "domain": "Declared example",
+          "tolerance": 1e-14,
+          "actual_shape": [
+            2001
+          ],
+          "expected_shape": [],
+          "allow_scalar": true,
+          "reason": "numeric comparison",
+          "residual": 3.618226171556464e-16,
+          "passed": true,
+          "actual": {
+            "shape": [
+              2001
+            ],
+            "finite": true
+          },
+          "expected": 1e-06
+        },
+        {
+          "name": "Admissible floor for worked reconstruction 2e-06",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Strong measurement certificate meets .001",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Whole-interval fit identity 0.0002",
+          "domain": "Declared example",
+          "tolerance": 1e-14,
+          "actual_shape": [
+            2001
+          ],
+          "expected_shape": [],
+          "allow_scalar": true,
+          "reason": "numeric comparison",
+          "residual": 4.330710052721787e-16,
+          "passed": true,
+          "actual": {
+            "shape": [
+              2001
+            ],
+            "finite": true
+          },
+          "expected": 0.0001
+        },
+        {
+          "name": "Admissible floor for worked reconstruction 0.0002",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Weaker measurement certificate",
+          "domain": "Declared example",
+          "tolerance": 1e-10,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 0.03090579175518477,
+          "expected": 0.03090579175518477
+        },
+        {
+          "name": "Own-model eligibility cat only",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Own-model eligibility animal",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Informative weighted inequality ([0.1001, 0.2, 0.6999], 1e-05, [1, 0, 0])",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Informative weighted inequality ([0.1001, 0.2, 0.6999], 1e-05, [0, 1, 0])",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Informative weighted inequality ([0.1001, 0.2, 0.6999], 1e-05, [1, 0, 1])",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Informative weighted inequality ([0.1001, 0.2, 0.6999], 1e-05, [0, 1, 1])",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Informative weighted inequality ([0.1001, 0.2, 0.6999], 0.001, [1, 0, 0])",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Informative weighted inequality ([0.1001, 0.2, 0.6999], 0.001, [0, 1, 0])",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Informative weighted inequality ([0.1001, 0.2, 0.6999], 0.001, [1, 0, 1])",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Informative weighted inequality ([0.1001, 0.2, 0.6999], 0.001, [0, 1, 1])",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Informative weighted inequality ([0.1001, 0.2, 0.6999], 0.02, [1, 0, 0])",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Informative weighted inequality ([0.1001, 0.2, 0.6999], 0.02, [0, 1, 0])",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Informative weighted inequality ([0.1001, 0.2, 0.6999], 0.02, [1, 0, 1])",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Informative weighted inequality ([0.1001, 0.2, 0.6999], 0.02, [0, 1, 1])",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Informative weighted inequality ([0.1, 0.45, 0.45], 1e-05, [1, 0, 0])",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Informative weighted inequality ([0.1, 0.45, 0.45], 1e-05, [0, 1, 0])",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Informative weighted inequality ([0.1, 0.45, 0.45], 1e-05, [1, 0, 1])",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Informative weighted inequality ([0.1, 0.45, 0.45], 1e-05, [0, 1, 1])",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Informative weighted inequality ([0.1, 0.45, 0.45], 0.001, [1, 0, 0])",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Informative weighted inequality ([0.1, 0.45, 0.45], 0.001, [0, 1, 0])",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Informative weighted inequality ([0.1, 0.45, 0.45], 0.001, [1, 0, 1])",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Informative weighted inequality ([0.1, 0.45, 0.45], 0.001, [0, 1, 1])",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Informative weighted inequality ([0.1, 0.45, 0.45], 0.02, [1, 0, 0])",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Informative weighted inequality ([0.1, 0.45, 0.45], 0.02, [0, 1, 0])",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Informative weighted inequality ([0.1, 0.45, 0.45], 0.02, [1, 0, 1])",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Informative weighted inequality ([0.1, 0.45, 0.45], 0.02, [0, 1, 1])",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Informative weighted inequality ([0.3, 0.3, 0.4], 1e-05, [1, 0, 0])",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Informative weighted inequality ([0.3, 0.3, 0.4], 1e-05, [0, 1, 0])",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Informative weighted inequality ([0.3, 0.3, 0.4], 1e-05, [1, 0, 1])",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Informative weighted inequality ([0.3, 0.3, 0.4], 1e-05, [0, 1, 1])",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Informative weighted inequality ([0.3, 0.3, 0.4], 0.001, [1, 0, 0])",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Informative weighted inequality ([0.3, 0.3, 0.4], 0.001, [0, 1, 0])",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Informative weighted inequality ([0.3, 0.3, 0.4], 0.001, [1, 0, 1])",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Informative weighted inequality ([0.3, 0.3, 0.4], 0.001, [0, 1, 1])",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Informative weighted inequality ([0.3, 0.3, 0.4], 0.02, [1, 0, 0])",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Informative weighted inequality ([0.3, 0.3, 0.4], 0.02, [0, 1, 0])",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Informative weighted inequality ([0.3, 0.3, 0.4], 0.02, [1, 0, 1])",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Informative weighted inequality ([0.3, 0.3, 0.4], 0.02, [0, 1, 1])",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "section": "Continued consultation and partial evidence",
+      "record_count": 264,
+      "failure_count": 0,
+      "records": [
+        {
+          "name": "Equal route entropy",
+          "domain": "Declared example",
+          "tolerance": 1e-14,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 2.4056390622295662,
+          "expected": 2.4056390622295662
+        },
+        {
+          "name": "Specified entropy",
+          "domain": "Declared example",
+          "tolerance": 1e-14,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 2.4056390622295662,
+          "expected": 2.4056390622295662
+        },
+        {
+          "name": "Enumerated route and filler values",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [
+            2,
+            2
+          ],
+          "expected_shape": [
+            2,
+            2
+          ],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.5,
+              0.75
+            ]
+          ],
+          "expected": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.5,
+              0.75
+            ]
+          ]
+        },
+        {
+          "name": "Adaptive accuracy ('A', 0)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Independent evidence enumeration 0",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Adaptive accuracy ('B', 0)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Independent evidence enumeration 0",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Adaptive accuracy ('A', 1)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Independent evidence enumeration 1",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Adaptive accuracy ('B', 1)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Independent evidence enumeration 1",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Adaptive accuracy ('A', 2)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Independent evidence enumeration 2",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Adaptive accuracy ('B', 2)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Independent evidence enumeration 2",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Adaptive accuracy ('A', 3)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Independent evidence enumeration 3",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Adaptive accuracy ('B', 3)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Independent evidence enumeration 3",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Adaptive accuracy ('A', 4)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Independent evidence enumeration 4",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Adaptive accuracy ('B', 4)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Independent evidence enumeration 4",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Adaptive accuracy ('A', 5)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Independent evidence enumeration 5",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Adaptive accuracy ('B', 5)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Independent evidence enumeration 5",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Adaptive accuracy ('A', 6)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Independent evidence enumeration 6",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Adaptive accuracy ('B', 6)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Independent evidence enumeration 6",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Exact partial-evidence reversal",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Budget increments recover histogram [1, 1, 3, 3, 4, 4]",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Budget increments recover histogram [2, 2, 2, 2, 2, 6]",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (1, 1, 0)",
+          "domain": "All 1 partitions of 1 sources; M=1, B=0",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (1, 1, 1)",
+          "domain": "All 1 partitions of 1 sources; M=1, B=1",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (2, 1, 0)",
+          "domain": "All 2 partitions of 2 sources; M=1, B=0",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (2, 1, 1)",
+          "domain": "All 2 partitions of 2 sources; M=1, B=1",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (2, 1, 2)",
+          "domain": "All 2 partitions of 2 sources; M=1, B=2",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (2, 2, 0)",
+          "domain": "All 2 partitions of 2 sources; M=2, B=0",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (2, 2, 1)",
+          "domain": "All 2 partitions of 2 sources; M=2, B=1",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (2, 2, 2)",
+          "domain": "All 2 partitions of 2 sources; M=2, B=2",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (3, 1, 0)",
+          "domain": "All 5 partitions of 3 sources; M=1, B=0",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (3, 1, 1)",
+          "domain": "All 5 partitions of 3 sources; M=1, B=1",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (3, 1, 2)",
+          "domain": "All 5 partitions of 3 sources; M=1, B=2",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (3, 1, 3)",
+          "domain": "All 5 partitions of 3 sources; M=1, B=3",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (3, 2, 0)",
+          "domain": "All 5 partitions of 3 sources; M=2, B=0",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (3, 2, 1)",
+          "domain": "All 5 partitions of 3 sources; M=2, B=1",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (3, 2, 2)",
+          "domain": "All 5 partitions of 3 sources; M=2, B=2",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (3, 2, 3)",
+          "domain": "All 5 partitions of 3 sources; M=2, B=3",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (3, 3, 0)",
+          "domain": "All 5 partitions of 3 sources; M=3, B=0",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (3, 3, 1)",
+          "domain": "All 5 partitions of 3 sources; M=3, B=1",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (3, 3, 2)",
+          "domain": "All 5 partitions of 3 sources; M=3, B=2",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (3, 3, 3)",
+          "domain": "All 5 partitions of 3 sources; M=3, B=3",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (4, 1, 0)",
+          "domain": "All 15 partitions of 4 sources; M=1, B=0",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (4, 1, 1)",
+          "domain": "All 15 partitions of 4 sources; M=1, B=1",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (4, 1, 2)",
+          "domain": "All 15 partitions of 4 sources; M=1, B=2",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (4, 1, 3)",
+          "domain": "All 15 partitions of 4 sources; M=1, B=3",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (4, 1, 4)",
+          "domain": "All 15 partitions of 4 sources; M=1, B=4",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (4, 2, 0)",
+          "domain": "All 15 partitions of 4 sources; M=2, B=0",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (4, 2, 1)",
+          "domain": "All 15 partitions of 4 sources; M=2, B=1",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (4, 2, 2)",
+          "domain": "All 15 partitions of 4 sources; M=2, B=2",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (4, 2, 3)",
+          "domain": "All 15 partitions of 4 sources; M=2, B=3",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (4, 2, 4)",
+          "domain": "All 15 partitions of 4 sources; M=2, B=4",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (4, 3, 0)",
+          "domain": "All 15 partitions of 4 sources; M=3, B=0",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (4, 3, 1)",
+          "domain": "All 15 partitions of 4 sources; M=3, B=1",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (4, 3, 2)",
+          "domain": "All 15 partitions of 4 sources; M=3, B=2",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (4, 3, 3)",
+          "domain": "All 15 partitions of 4 sources; M=3, B=3",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (4, 3, 4)",
+          "domain": "All 15 partitions of 4 sources; M=3, B=4",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (4, 4, 0)",
+          "domain": "All 15 partitions of 4 sources; M=4, B=0",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (4, 4, 1)",
+          "domain": "All 15 partitions of 4 sources; M=4, B=1",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (4, 4, 2)",
+          "domain": "All 15 partitions of 4 sources; M=4, B=2",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (4, 4, 3)",
+          "domain": "All 15 partitions of 4 sources; M=4, B=3",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (4, 4, 4)",
+          "domain": "All 15 partitions of 4 sources; M=4, B=4",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (5, 1, 0)",
+          "domain": "All 52 partitions of 5 sources; M=1, B=0",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (5, 1, 1)",
+          "domain": "All 52 partitions of 5 sources; M=1, B=1",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (5, 1, 2)",
+          "domain": "All 52 partitions of 5 sources; M=1, B=2",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (5, 1, 3)",
+          "domain": "All 52 partitions of 5 sources; M=1, B=3",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (5, 1, 4)",
+          "domain": "All 52 partitions of 5 sources; M=1, B=4",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (5, 1, 5)",
+          "domain": "All 52 partitions of 5 sources; M=1, B=5",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (5, 2, 0)",
+          "domain": "All 52 partitions of 5 sources; M=2, B=0",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (5, 2, 1)",
+          "domain": "All 52 partitions of 5 sources; M=2, B=1",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (5, 2, 2)",
+          "domain": "All 52 partitions of 5 sources; M=2, B=2",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (5, 2, 3)",
+          "domain": "All 52 partitions of 5 sources; M=2, B=3",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (5, 2, 4)",
+          "domain": "All 52 partitions of 5 sources; M=2, B=4",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (5, 2, 5)",
+          "domain": "All 52 partitions of 5 sources; M=2, B=5",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (5, 3, 0)",
+          "domain": "All 52 partitions of 5 sources; M=3, B=0",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (5, 3, 1)",
+          "domain": "All 52 partitions of 5 sources; M=3, B=1",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (5, 3, 2)",
+          "domain": "All 52 partitions of 5 sources; M=3, B=2",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (5, 3, 3)",
+          "domain": "All 52 partitions of 5 sources; M=3, B=3",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (5, 3, 4)",
+          "domain": "All 52 partitions of 5 sources; M=3, B=4",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (5, 3, 5)",
+          "domain": "All 52 partitions of 5 sources; M=3, B=5",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (5, 4, 0)",
+          "domain": "All 52 partitions of 5 sources; M=4, B=0",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (5, 4, 1)",
+          "domain": "All 52 partitions of 5 sources; M=4, B=1",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (5, 4, 2)",
+          "domain": "All 52 partitions of 5 sources; M=4, B=2",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (5, 4, 3)",
+          "domain": "All 52 partitions of 5 sources; M=4, B=3",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (5, 4, 4)",
+          "domain": "All 52 partitions of 5 sources; M=4, B=4",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (5, 4, 5)",
+          "domain": "All 52 partitions of 5 sources; M=4, B=5",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (5, 5, 0)",
+          "domain": "All 52 partitions of 5 sources; M=5, B=0",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (5, 5, 1)",
+          "domain": "All 52 partitions of 5 sources; M=5, B=1",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (5, 5, 2)",
+          "domain": "All 52 partitions of 5 sources; M=5, B=2",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (5, 5, 3)",
+          "domain": "All 52 partitions of 5 sources; M=5, B=3",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (5, 5, 4)",
+          "domain": "All 52 partitions of 5 sources; M=5, B=4",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (5, 5, 5)",
+          "domain": "All 52 partitions of 5 sources; M=5, B=5",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (6, 1, 0)",
+          "domain": "All 203 partitions of 6 sources; M=1, B=0",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (6, 1, 1)",
+          "domain": "All 203 partitions of 6 sources; M=1, B=1",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (6, 1, 2)",
+          "domain": "All 203 partitions of 6 sources; M=1, B=2",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (6, 1, 3)",
+          "domain": "All 203 partitions of 6 sources; M=1, B=3",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (6, 1, 4)",
+          "domain": "All 203 partitions of 6 sources; M=1, B=4",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (6, 1, 5)",
+          "domain": "All 203 partitions of 6 sources; M=1, B=5",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (6, 1, 6)",
+          "domain": "All 203 partitions of 6 sources; M=1, B=6",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (6, 2, 0)",
+          "domain": "All 203 partitions of 6 sources; M=2, B=0",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (6, 2, 1)",
+          "domain": "All 203 partitions of 6 sources; M=2, B=1",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (6, 2, 2)",
+          "domain": "All 203 partitions of 6 sources; M=2, B=2",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (6, 2, 3)",
+          "domain": "All 203 partitions of 6 sources; M=2, B=3",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (6, 2, 4)",
+          "domain": "All 203 partitions of 6 sources; M=2, B=4",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (6, 2, 5)",
+          "domain": "All 203 partitions of 6 sources; M=2, B=5",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (6, 2, 6)",
+          "domain": "All 203 partitions of 6 sources; M=2, B=6",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (6, 3, 0)",
+          "domain": "All 203 partitions of 6 sources; M=3, B=0",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (6, 3, 1)",
+          "domain": "All 203 partitions of 6 sources; M=3, B=1",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (6, 3, 2)",
+          "domain": "All 203 partitions of 6 sources; M=3, B=2",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (6, 3, 3)",
+          "domain": "All 203 partitions of 6 sources; M=3, B=3",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (6, 3, 4)",
+          "domain": "All 203 partitions of 6 sources; M=3, B=4",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (6, 3, 5)",
+          "domain": "All 203 partitions of 6 sources; M=3, B=5",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (6, 3, 6)",
+          "domain": "All 203 partitions of 6 sources; M=3, B=6",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (6, 4, 0)",
+          "domain": "All 203 partitions of 6 sources; M=4, B=0",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (6, 4, 1)",
+          "domain": "All 203 partitions of 6 sources; M=4, B=1",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (6, 4, 2)",
+          "domain": "All 203 partitions of 6 sources; M=4, B=2",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (6, 4, 3)",
+          "domain": "All 203 partitions of 6 sources; M=4, B=3",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (6, 4, 4)",
+          "domain": "All 203 partitions of 6 sources; M=4, B=4",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (6, 4, 5)",
+          "domain": "All 203 partitions of 6 sources; M=4, B=5",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (6, 4, 6)",
+          "domain": "All 203 partitions of 6 sources; M=4, B=6",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (6, 5, 0)",
+          "domain": "All 203 partitions of 6 sources; M=5, B=0",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (6, 5, 1)",
+          "domain": "All 203 partitions of 6 sources; M=5, B=1",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (6, 5, 2)",
+          "domain": "All 203 partitions of 6 sources; M=5, B=2",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (6, 5, 3)",
+          "domain": "All 203 partitions of 6 sources; M=5, B=3",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (6, 5, 4)",
+          "domain": "All 203 partitions of 6 sources; M=5, B=4",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (6, 5, 5)",
+          "domain": "All 203 partitions of 6 sources; M=5, B=5",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (6, 5, 6)",
+          "domain": "All 203 partitions of 6 sources; M=5, B=6",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (6, 6, 0)",
+          "domain": "All 203 partitions of 6 sources; M=6, B=0",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (6, 6, 1)",
+          "domain": "All 203 partitions of 6 sources; M=6, B=1",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (6, 6, 2)",
+          "domain": "All 203 partitions of 6 sources; M=6, B=2",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (6, 6, 3)",
+          "domain": "All 203 partitions of 6 sources; M=6, B=3",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (6, 6, 4)",
+          "domain": "All 203 partitions of 6 sources; M=6, B=4",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (6, 6, 5)",
+          "domain": "All 203 partitions of 6 sources; M=6, B=5",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Encoder capacity (6, 6, 6)",
+          "domain": "All 203 partitions of 6 sources; M=6, B=6",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Schedule coverage (1, 0)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Schedule coverage (1, 1)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Schedule coverage (2, 0)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Schedule coverage (2, 1)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Schedule coverage (2, 2)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Schedule coverage (3, 0)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Schedule coverage (3, 1)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Schedule coverage (3, 2)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Schedule coverage (3, 3)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Schedule coverage (4, 0)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Schedule coverage (4, 1)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Schedule coverage (4, 2)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Schedule coverage (4, 3)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Schedule coverage (4, 4)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Schedule coverage (5, 0)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Schedule coverage (5, 1)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Schedule coverage (5, 2)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Schedule coverage (5, 3)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Schedule coverage (5, 4)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Schedule coverage (5, 5)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Schedule coverage (6, 0)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Schedule coverage (6, 1)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Schedule coverage (6, 2)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Schedule coverage (6, 3)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Schedule coverage (6, 4)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Schedule coverage (6, 5)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Schedule coverage (6, 6)",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (1, 0, Fraction(1, 2), Fraction(1, 2))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (1, 0, Fraction(1, 2), Fraction(1, 3))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (1, 0, Fraction(3, 4), Fraction(1, 2))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (1, 0, Fraction(3, 4), Fraction(1, 3))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (1, 0, Fraction(1, 1), Fraction(1, 2))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (1, 0, Fraction(1, 1), Fraction(1, 3))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (1, 1, Fraction(1, 2), Fraction(1, 2))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (1, 1, Fraction(1, 2), Fraction(1, 3))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (1, 1, Fraction(3, 4), Fraction(1, 2))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (1, 1, Fraction(3, 4), Fraction(1, 3))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (1, 1, Fraction(1, 1), Fraction(1, 2))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (1, 1, Fraction(1, 1), Fraction(1, 3))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (2, 0, Fraction(1, 2), Fraction(1, 2))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (2, 0, Fraction(1, 2), Fraction(1, 3))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (2, 0, Fraction(3, 4), Fraction(1, 2))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (2, 0, Fraction(3, 4), Fraction(1, 3))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (2, 0, Fraction(1, 1), Fraction(1, 2))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (2, 0, Fraction(1, 1), Fraction(1, 3))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (2, 1, Fraction(1, 2), Fraction(1, 2))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (2, 1, Fraction(1, 2), Fraction(1, 3))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (2, 1, Fraction(3, 4), Fraction(1, 2))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (2, 1, Fraction(3, 4), Fraction(1, 3))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (2, 1, Fraction(1, 1), Fraction(1, 2))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (2, 1, Fraction(1, 1), Fraction(1, 3))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (2, 2, Fraction(1, 2), Fraction(1, 2))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (2, 2, Fraction(1, 2), Fraction(1, 3))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (2, 2, Fraction(3, 4), Fraction(1, 2))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (2, 2, Fraction(3, 4), Fraction(1, 3))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (2, 2, Fraction(1, 1), Fraction(1, 2))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (2, 2, Fraction(1, 1), Fraction(1, 3))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (3, 0, Fraction(1, 2), Fraction(1, 2))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (3, 0, Fraction(1, 2), Fraction(1, 3))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (3, 0, Fraction(3, 4), Fraction(1, 2))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (3, 0, Fraction(3, 4), Fraction(1, 3))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (3, 0, Fraction(1, 1), Fraction(1, 2))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (3, 0, Fraction(1, 1), Fraction(1, 3))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (3, 1, Fraction(1, 2), Fraction(1, 2))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (3, 1, Fraction(1, 2), Fraction(1, 3))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (3, 1, Fraction(3, 4), Fraction(1, 2))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (3, 1, Fraction(3, 4), Fraction(1, 3))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (3, 1, Fraction(1, 1), Fraction(1, 2))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (3, 1, Fraction(1, 1), Fraction(1, 3))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (3, 2, Fraction(1, 2), Fraction(1, 2))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (3, 2, Fraction(1, 2), Fraction(1, 3))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (3, 2, Fraction(3, 4), Fraction(1, 2))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (3, 2, Fraction(3, 4), Fraction(1, 3))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (3, 2, Fraction(1, 1), Fraction(1, 2))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (3, 2, Fraction(1, 1), Fraction(1, 3))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (3, 3, Fraction(1, 2), Fraction(1, 2))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (3, 3, Fraction(1, 2), Fraction(1, 3))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (3, 3, Fraction(3, 4), Fraction(1, 2))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (3, 3, Fraction(3, 4), Fraction(1, 3))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (3, 3, Fraction(1, 1), Fraction(1, 2))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (3, 3, Fraction(1, 1), Fraction(1, 3))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (4, 0, Fraction(1, 2), Fraction(1, 2))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (4, 0, Fraction(1, 2), Fraction(1, 3))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (4, 0, Fraction(3, 4), Fraction(1, 2))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (4, 0, Fraction(3, 4), Fraction(1, 3))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (4, 0, Fraction(1, 1), Fraction(1, 2))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (4, 0, Fraction(1, 1), Fraction(1, 3))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (4, 1, Fraction(1, 2), Fraction(1, 2))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (4, 1, Fraction(1, 2), Fraction(1, 3))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (4, 1, Fraction(3, 4), Fraction(1, 2))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (4, 1, Fraction(3, 4), Fraction(1, 3))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (4, 1, Fraction(1, 1), Fraction(1, 2))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (4, 1, Fraction(1, 1), Fraction(1, 3))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (4, 2, Fraction(1, 2), Fraction(1, 2))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (4, 2, Fraction(1, 2), Fraction(1, 3))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (4, 2, Fraction(3, 4), Fraction(1, 2))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (4, 2, Fraction(3, 4), Fraction(1, 3))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (4, 2, Fraction(1, 1), Fraction(1, 2))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (4, 2, Fraction(1, 1), Fraction(1, 3))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (4, 3, Fraction(1, 2), Fraction(1, 2))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (4, 3, Fraction(1, 2), Fraction(1, 3))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (4, 3, Fraction(3, 4), Fraction(1, 2))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (4, 3, Fraction(3, 4), Fraction(1, 3))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (4, 3, Fraction(1, 1), Fraction(1, 2))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (4, 3, Fraction(1, 1), Fraction(1, 3))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (4, 4, Fraction(1, 2), Fraction(1, 2))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (4, 4, Fraction(1, 2), Fraction(1, 3))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (4, 4, Fraction(3, 4), Fraction(1, 2))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (4, 4, Fraction(3, 4), Fraction(1, 3))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (4, 4, Fraction(1, 1), Fraction(1, 2))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Clue boundary (4, 4, Fraction(1, 1), Fraction(1, 3))",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Poisson versus waiting-time distributions",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [
+            301
+          ],
+          "expected_shape": [
+            301
+          ],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": {
+            "shape": [
+              301
+            ],
+            "finite": true
+          },
+          "expected": {
+            "shape": [
+              301
+            ],
+            "finite": true
+          }
+        },
+        {
+          "name": "Initial continuation velocities",
+          "domain": "Declared example",
+          "tolerance": 5e-05,
+          "actual_shape": [
+            2
+          ],
+          "expected_shape": [
+            2
+          ],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 3.3001991142644904e-05,
+          "passed": true,
+          "actual": [
+            0.49996699800885736,
+            0.2499999996710796
+          ],
+          "expected": [
+            0.5,
+            0.25
+          ]
+        },
+        {
+          "name": "No common one-probe continuation on two routes",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Broken disclosure is detected",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Broken decoder is detected",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Route-disclosing miss exhaustive states",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Unrecognized response Bayes grouping",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "section": "Analytic and mechanism constructions",
+      "record_count": 78,
+      "failure_count": 0,
+      "records": [
+        {
+          "name": "Kinetic trajectory versus ODE",
+          "domain": "Declared example",
+          "tolerance": 2e-10,
+          "actual_shape": [
+            501
+          ],
+          "expected_shape": [
+            501
+          ],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 5.0563775388923204e-11,
+          "passed": true,
+          "actual": {
+            "shape": [
+              501
+            ],
+            "finite": true
+          },
+          "expected": {
+            "shape": [
+              501
+            ],
+            "finite": true
+          }
+        },
+        {
+          "name": "Integrated density recovers probability",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 1.1102230246251565e-16,
+          "passed": true,
+          "actual": 0.9865247177786955,
+          "expected": 0.9865247177786954
+        },
+        {
+          "name": "Threshold substitution (0.5, 0.1)",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 1.3877787807814457e-17,
+          "passed": true,
+          "actual": 0.09999999999999999,
+          "expected": 0.1
+        },
+        {
+          "name": "Threshold substitution (0.5, 0.5)",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 0.5,
+          "expected": 0.5
+        },
+        {
+          "name": "Threshold substitution (0.5, 0.9)",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 0.9,
+          "expected": 0.9
+        },
+        {
+          "name": "Threshold substitution (1, 0.1)",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 1.249000902703301e-16,
+          "passed": true,
+          "actual": 0.10000000000000013,
+          "expected": 0.1
+        },
+        {
+          "name": "Threshold substitution (1, 0.5)",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 0.5,
+          "expected": 0.5
+        },
+        {
+          "name": "Threshold substitution (1, 0.9)",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 0.9,
+          "expected": 0.9
+        },
+        {
+          "name": "Threshold substitution (2, 0.1)",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 2.3592239273284576e-16,
+          "passed": true,
+          "actual": 0.10000000000000024,
+          "expected": 0.1
+        },
+        {
+          "name": "Threshold substitution (2, 0.5)",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 2.220446049250313e-16,
+          "passed": true,
+          "actual": 0.5000000000000002,
+          "expected": 0.5
+        },
+        {
+          "name": "Threshold substitution (2, 0.9)",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 0.9,
+          "expected": 0.9
+        },
+        {
+          "name": "Finite-difference inverse on interior",
+          "domain": "Declared example",
+          "tolerance": 0.0002,
+          "actual_shape": [
+            289
+          ],
+          "expected_shape": [
+            289
+          ],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 8.212812301533479e-05,
+          "passed": true,
+          "actual": {
+            "shape": [
+              289
+            ],
+            "finite": true
+          },
+          "expected": {
+            "shape": [
+              289
+            ],
+            "finite": true
+          }
+        },
+        {
+          "name": "Exact negative Pick determinant",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Positive pair minors",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Floating joint exclusion",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Strip nodes at specified origin",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [
+            3
+          ],
+          "expected_shape": [
+            3
+          ],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": [
+            -0.5,
+            0.0,
+            0.5
+          ],
+          "expected": [
+            -0.5,
+            0.0,
+            0.5
+          ]
+        },
+        {
+          "name": "Strip interior grid animal",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Real calibrated speed animal",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Strip interior grid two costs",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Real calibrated speed two costs",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Saturating two-group costs",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [
+            501
+          ],
+          "expected_shape": [],
+          "allow_scalar": true,
+          "reason": "numeric comparison",
+          "residual": 1.1102230246251565e-14,
+          "passed": true,
+          "actual": {
+            "shape": [
+              501
+            ],
+            "finite": true
+          },
+          "expected": 1.0
+        },
+        {
+          "name": "Strip interior grid common factor",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Real calibrated speed common factor",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Common-factor certificate slack",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [
+            501
+          ],
+          "expected_shape": [],
+          "allow_scalar": true,
+          "reason": "numeric comparison",
+          "residual": 9.43689570931383e-15,
+          "passed": true,
+          "actual": {
+            "shape": [
+              501
+            ],
+            "finite": true
+          },
+          "expected": 0.5
+        },
+        {
+          "name": "Hidden factor target 0",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [
+            501
+          ],
+          "expected_shape": [
+            501
+          ],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 2.220446049250313e-16,
+          "passed": true,
+          "actual": {
+            "shape": [
+              501
+            ],
+            "finite": true
+          },
+          "expected": {
+            "shape": [
+              501
+            ],
+            "finite": true
+          }
+        },
+        {
+          "name": "Product KL decomposition 0",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [
+            501
+          ],
+          "expected_shape": [
+            501
+          ],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 3.3306690738754696e-16,
+          "passed": true,
+          "actual": {
+            "shape": [
+              501
+            ],
+            "finite": true
+          },
+          "expected": {
+            "shape": [
+              501
+            ],
+            "finite": true
+          }
+        },
+        {
+          "name": "Hidden factor target 1",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [
+            501
+          ],
+          "expected_shape": [
+            501
+          ],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 3.3306690738754696e-16,
+          "passed": true,
+          "actual": {
+            "shape": [
+              501
+            ],
+            "finite": true
+          },
+          "expected": {
+            "shape": [
+              501
+            ],
+            "finite": true
+          }
+        },
+        {
+          "name": "Product KL decomposition 1",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [
+            501
+          ],
+          "expected_shape": [
+            501
+          ],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 6.661338147750939e-16,
+          "passed": true,
+          "actual": {
+            "shape": [
+              501
+            ],
+            "finite": true
+          },
+          "expected": {
+            "shape": [
+              501
+            ],
+            "finite": true
+          }
+        },
+        {
+          "name": "Hidden factor target 4",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [
+            501
+          ],
+          "expected_shape": [
+            501
+          ],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 2.220446049250313e-16,
+          "passed": true,
+          "actual": {
+            "shape": [
+              501
+            ],
+            "finite": true
+          },
+          "expected": {
+            "shape": [
+              501
+            ],
+            "finite": true
+          }
+        },
+        {
+          "name": "Product KL decomposition 4",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [
+            501
+          ],
+          "expected_shape": [
+            501
+          ],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 6.661338147750939e-16,
+          "passed": true,
+          "actual": {
+            "shape": [
+              501
+            ],
+            "finite": true
+          },
+          "expected": {
+            "shape": [
+              501
+            ],
+            "finite": true
+          }
+        },
+        {
+          "name": "Hidden factor target 10",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [
+            501
+          ],
+          "expected_shape": [
+            501
+          ],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 2.220446049250313e-16,
+          "passed": true,
+          "actual": {
+            "shape": [
+              501
+            ],
+            "finite": true
+          },
+          "expected": {
+            "shape": [
+              501
+            ],
+            "finite": true
+          }
+        },
+        {
+          "name": "Product KL decomposition 10",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [
+            501
+          ],
+          "expected_shape": [
+            501
+          ],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 6.661338147750939e-16,
+          "passed": true,
+          "actual": {
+            "shape": [
+              501
+            ],
+            "finite": true
+          },
+          "expected": {
+            "shape": [
+              501
+            ],
+            "finite": true
+          }
+        },
+        {
+          "name": "Logistic/tanh alias",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [
+            501
+          ],
+          "expected_shape": [
+            501
+          ],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 2.220446049250313e-16,
+          "passed": true,
+          "actual": {
+            "shape": [
+              501
+            ],
+            "finite": true
+          },
+          "expected": {
+            "shape": [
+              501
+            ],
+            "finite": true
+          }
+        },
+        {
+          "name": "Nonlogistic real-cap witness",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Cue ODE (0, 0)",
+          "domain": "Declared example",
+          "tolerance": 2e-12,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 5.3512749786932545e-14,
+          "passed": true,
+          "actual": 0.6321205588285042,
+          "expected": 0.6321205588285577
+        },
+        {
+          "name": "Arrival-weighted persistent budget (0, 0)",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 0.9932620530009145,
+          "expected": 0.9932620530009145
+        },
+        {
+          "name": "Cue ODE (0, 1)",
+          "domain": "Declared example",
+          "tolerance": 2e-12,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 5.3512749786932545e-14,
+          "passed": true,
+          "actual": 0.6321205588285042,
+          "expected": 0.6321205588285577
+        },
+        {
+          "name": "Arrival-weighted persistent budget (0, 1)",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 1.1102230246251565e-16,
+          "passed": true,
+          "actual": 0.9816843611112658,
+          "expected": 0.9816843611112659
+        },
+        {
+          "name": "Cue ODE (0, 2)",
+          "domain": "Declared example",
+          "tolerance": 2e-12,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 5.3512749786932545e-14,
+          "passed": true,
+          "actual": 0.6321205588285042,
+          "expected": 0.6321205588285577
+        },
+        {
+          "name": "Arrival-weighted persistent budget (0, 2)",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 0.950212931632136,
+          "expected": 0.950212931632136
+        },
+        {
+          "name": "Cue ODE (0, 3)",
+          "domain": "Declared example",
+          "tolerance": 2e-12,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 5.3512749786932545e-14,
+          "passed": true,
+          "actual": 0.6321205588285042,
+          "expected": 0.6321205588285577
+        },
+        {
+          "name": "Arrival-weighted persistent budget (0, 3)",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 0.8646647167633873,
+          "expected": 0.8646647167633873
+        },
+        {
+          "name": "Cue ODE (0.2, 0)",
+          "domain": "Declared example",
+          "tolerance": 2e-12,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 1.8318679906315083e-14,
+          "passed": true,
+          "actual": 0.2616614007338591,
+          "expected": 0.26166140073384075
+        },
+        {
+          "name": "Arrival-weighted persistent budget (0.2, 0)",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 0.9932620530009145,
+          "expected": 0.9932620530009145
+        },
+        {
+          "name": "Cue ODE (0.2, 1)",
+          "domain": "Declared example",
+          "tolerance": 2e-12,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 8.604228440844963e-15,
+          "passed": true,
+          "actual": 0.31959395656037515,
+          "expected": 0.31959395656036654
+        },
+        {
+          "name": "Arrival-weighted persistent budget (0.2, 1)",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 1.1102230246251565e-16,
+          "passed": true,
+          "actual": 0.9816843611112658,
+          "expected": 0.9816843611112659
+        },
+        {
+          "name": "Cue ODE (0.2, 2)",
+          "domain": "Declared example",
+          "tolerance": 2e-12,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 6.050715484207103e-15,
+          "passed": true,
+          "actual": 0.3903529400341472,
+          "expected": 0.3903529400341533
+        },
+        {
+          "name": "Arrival-weighted persistent budget (0.2, 2)",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 0.950212931632136,
+          "expected": 0.950212931632136
+        },
+        {
+          "name": "Cue ODE (0.2, 3)",
+          "domain": "Declared example",
+          "tolerance": 2e-12,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 2.6922908347160046e-14,
+          "passed": true,
+          "actual": 0.4767781576136192,
+          "expected": 0.4767781576136461
+        },
+        {
+          "name": "Arrival-weighted persistent budget (0.2, 3)",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 0.8646647167633873,
+          "expected": 0.8646647167633873
+        },
+        {
+          "name": "Initiation density integrates to one (0.5, 0.5)",
+          "domain": "Declared example",
+          "tolerance": 2e-10,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 2.220446049250313e-16,
+          "passed": true,
+          "actual": 1.0000000000000002,
+          "expected": 1.0
+        },
+        {
+          "name": "Independent convolution (0.5, 0.5)",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 5.551115123125783e-17,
+          "passed": true,
+          "actual": 5.551115123125783e-17,
+          "expected": 0.0
+        },
+        {
+          "name": "Shared-onset derivative diagnostic (0.5, 0.5)",
+          "domain": "Declared example",
+          "tolerance": 2e-08,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 3.658229275060876e-11,
+          "passed": true,
+          "actual": 0.5000000000365823,
+          "expected": 0.5
+        },
+        {
+          "name": "Initiation density integrates to one (0.5, 1.0)",
+          "domain": "Declared example",
+          "tolerance": 2e-10,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 1.1102230246251565e-16,
+          "passed": true,
+          "actual": 0.9999999999999999,
+          "expected": 1.0
+        },
+        {
+          "name": "Independent convolution (0.5, 1.0)",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 5.551115123125783e-17,
+          "passed": true,
+          "actual": 5.551115123125783e-17,
+          "expected": 0.0
+        },
+        {
+          "name": "Shared-onset derivative diagnostic (0.5, 1.0)",
+          "domain": "Declared example",
+          "tolerance": 2e-08,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 5.878675324311189e-11,
+          "passed": true,
+          "actual": 0.5000000000587868,
+          "expected": 0.5
+        },
+        {
+          "name": "Initiation density integrates to one (1, 1)",
+          "domain": "Declared example",
+          "tolerance": 2e-10,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 1.0,
+          "expected": 1.0
+        },
+        {
+          "name": "Independent convolution (1, 1)",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 1.1102230246251565e-16,
+          "passed": true,
+          "actual": 1.1102230246251565e-16,
+          "expected": 0.0
+        },
+        {
+          "name": "Shared-onset derivative diagnostic (1, 1)",
+          "domain": "Declared example",
+          "tolerance": 2e-08,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 1.6198242747123004e-10,
+          "passed": true,
+          "actual": 1.0000000001619824,
+          "expected": 1.0
+        },
+        {
+          "name": "Initiation density integrates to one (1, 2)",
+          "domain": "Declared example",
+          "tolerance": 2e-10,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 1.1102230246251565e-16,
+          "passed": true,
+          "actual": 0.9999999999999999,
+          "expected": 1.0
+        },
+        {
+          "name": "Independent convolution (1, 2)",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 5.551115123125783e-17,
+          "passed": true,
+          "actual": 5.551115123125783e-17,
+          "expected": 0.0
+        },
+        {
+          "name": "Shared-onset derivative diagnostic (1, 2)",
+          "domain": "Declared example",
+          "tolerance": 2e-08,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 1.453290821018527e-10,
+          "passed": true,
+          "actual": 1.000000000145329,
+          "expected": 1.0
+        },
+        {
+          "name": "Initiation density integrates to one (2, 2)",
+          "domain": "Declared example",
+          "tolerance": 2e-10,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 5.551115123125783e-16,
+          "passed": true,
+          "actual": 0.9999999999999994,
+          "expected": 1.0
+        },
+        {
+          "name": "Independent convolution (2, 2)",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 2.7755575615628914e-17,
+          "passed": true,
+          "actual": 2.7755575615628914e-17,
+          "expected": 0.0
+        },
+        {
+          "name": "Shared-onset derivative diagnostic (2, 2)",
+          "domain": "Declared example",
+          "tolerance": 2e-08,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 5.127027691287367e-10,
+          "passed": true,
+          "actual": 2.0000000005127028,
+          "expected": 2.0
+        },
+        {
+          "name": "Initiation density integrates to one (2, 4)",
+          "domain": "Declared example",
+          "tolerance": 2e-10,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 4.440892098500626e-16,
+          "passed": true,
+          "actual": 0.9999999999999996,
+          "expected": 1.0
+        },
+        {
+          "name": "Independent convolution (2, 4)",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 1.1102230246251565e-16,
+          "passed": true,
+          "actual": 1.1102230246251565e-16,
+          "expected": 0.0
+        },
+        {
+          "name": "Shared-onset derivative diagnostic (2, 4)",
+          "domain": "Declared example",
+          "tolerance": 2e-08,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 5.349072296212398e-10,
+          "passed": true,
+          "actual": 2.0000000005349072,
+          "expected": 2.0
+        },
+        {
+          "name": "Subcritical exponential rate yields negative density",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Exact shared-component contrast",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Variable ratio formula",
+          "domain": "Declared example",
+          "tolerance": 2e-11,
+          "actual_shape": [
+            500
+          ],
+          "expected_shape": [
+            500
+          ],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 5.773159728050814e-15,
+          "passed": true,
+          "actual": {
+            "shape": [
+              500
+            ],
+            "finite": true
+          },
+          "expected": {
+            "shape": [
+              500
+            ],
+            "finite": true
+          }
+        },
+        {
+          "name": "Two-component control cross-product",
+          "domain": "Declared example",
+          "tolerance": 1e-11,
+          "actual_shape": [],
+          "expected_shape": [],
+          "allow_scalar": false,
+          "reason": "numeric comparison",
+          "residual": 0.0,
+          "passed": true,
+          "actual": 0.0,
+          "expected": 0.0
+        },
+        {
+          "name": "Recovered acquisition from numerical trajectories",
+          "domain": "Declared example",
+          "tolerance": 3e-06,
+          "actual_shape": [
+            597
+          ],
+          "expected_shape": [],
+          "allow_scalar": true,
+          "reason": "numeric comparison",
+          "residual": 2.025361831581307e-06,
+          "passed": true,
+          "actual": {
+            "shape": [
+              597
+            ],
+            "finite": true
+          },
+          "expected": 0.6
+        },
+        {
+          "name": "Recovered loss from numerical trajectories",
+          "domain": "Declared example",
+          "tolerance": 2e-06,
+          "actual_shape": [
+            597
+          ],
+          "expected_shape": [],
+          "allow_scalar": true,
+          "reason": "numeric comparison",
+          "residual": 1.0126925270026454e-06,
+          "passed": true,
+          "actual": {
+            "shape": [
+              597
+            ],
+            "finite": true
+          },
+          "expected": 0.3
+        },
+        {
+          "name": "Nonnegative recovered rates",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Third preparation invariant",
+          "domain": "Declared example",
+          "tolerance": 1e-10,
+          "actual_shape": [
+            601
+          ],
+          "expected_shape": [],
+          "allow_scalar": true,
+          "reason": "numeric comparison",
+          "residual": 2.6767921212922374e-11,
+          "passed": true,
+          "actual": {
+            "shape": [
+              601
+            ],
+            "finite": true
+          },
+          "expected": 2.4999999999999996
+        },
+        {
+          "name": "Expanding difference rejects shared nonnegative rates",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        },
+        {
+          "name": "Regular and singular ceiling limits",
+          "domain": "Declared example",
+          "tolerance": "exact predicate",
+          "passed": true
+        }
+      ]
+    }
+  ],
+  "exceptions": [],
+  "record_count": 508,
+  "failure_count": 0,
+  "seconds": 2.474885300034657
+}

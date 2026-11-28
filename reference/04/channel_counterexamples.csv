@@ -1,0 +1,3 @@
+channel,actual_accuracy,route_blind_prediction,recognized_status_accuracy
+"Miss reveals route: N=3, B=2",1.0,0.8333333333333334,
+"Unrecognized opposite hit/miss bits: N=2, B=1",0.5,,1.0

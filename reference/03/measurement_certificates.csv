@@ -1,0 +1,3 @@
+measurement_budget,depth_tolerance,fitting_tolerance,pair_depth_tolerance,fit_residual,reconstructed_masses,target,target_error_bound,establishes_point001
+2e-06,1e-06,1e-06,2e-06,1.0000000003618226e-06,"(.2, .4, .4)",zero-cost level,0.00032040532995617545,True
+0.0002,0.0001,0.0001,0.0002,0.00010000000000043308,"(.2, .4, .4)",zero-cost level,0.03090579175518477,False

@@ -1,0 +1,6 @@
+candidate,cost,animal,prior_A,prior_B
+cat,0,True,0.2,0.2
+rat,1,True,0.3,0.1
+car,1,False,0.1,0.3
+cow,2,True,0.1,0.3
+cup,2,False,0.3,0.1

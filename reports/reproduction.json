@@ -1,0 +1,600 @@
+{
+  "environment": "Fresh virtual environment; Python 3.11.5 on Windows; declared requirements installed.",
+  "tests": 28,
+  "test_failures": 0,
+  "test_errors": 0,
+  "verification_records": 508,
+  "verification_failures": 0,
+  "code_cells": 45,
+  "fresh_kernels": 5,
+  "notebook_seconds": 25.005339100025594,
+  "full_sequence_seconds": 38.28188889985904,
+  "commands": [
+    {
+      "command": "python run_verification.py --output outputs/check-01",
+      "exit_code": 0
+    },
+    {
+      "command": "python run_notebooks.py --run-name run-01",
+      "exit_code": 0
+    },
+    {
+      "command": "python compare_reference.py --run outputs/run-01",
+      "exit_code": 0
+    },
+    {
+      "command": "python export_html.py --source outputs/run-01/notebooks --output outputs/run-01/html",
+      "exit_code": 0
+    }
+  ],
+  "reference_comparison": {
+    "tables": 45,
+    "failure_count": 0,
+    "records": [
+      {
+        "table": "01/animal_candidates.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {}
+      },
+      {
+        "table": "01/animal_results.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {}
+      },
+      {
+        "table": "01/binding.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {}
+      },
+      {
+        "table": "01/membership.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {}
+      },
+      {
+        "table": "02/allocations.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {}
+      },
+      {
+        "table": "02/application_outcomes.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {}
+      },
+      {
+        "table": "02/completion_intervals.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {}
+      },
+      {
+        "table": "02/editable_groups.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {}
+      },
+      {
+        "table": "02/editable_observations.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {}
+      },
+      {
+        "table": "02/editable_trajectory.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {}
+      },
+      {
+        "table": "02/error_amplification.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {}
+      },
+      {
+        "table": "02/feasibility.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {}
+      },
+      {
+        "table": "02/sampling_design.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {
+          "numerical_time_max_coordinate_difference": 0.0,
+          "numerical_time_max_objective_difference": 1.3877787807814457e-17,
+          "objective_tolerance": 2e-10
+        }
+      },
+      {
+        "table": "02/sampling_matrix.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {}
+      },
+      {
+        "table": "02/transcript.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {}
+      },
+      {
+        "table": "02/worked_times.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {}
+      },
+      {
+        "table": "03/asymptotic_regime.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {}
+      },
+      {
+        "table": "03/asymptotic_suprema.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {}
+      },
+      {
+        "table": "03/certificate.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {}
+      },
+      {
+        "table": "03/cluster_bounds.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {}
+      },
+      {
+        "table": "03/horizon_gaps.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {}
+      },
+      {
+        "table": "03/informative_mass_pairs.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {}
+      },
+      {
+        "table": "03/measurement_certificates.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {}
+      },
+      {
+        "table": "03/measurement_curve.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {}
+      },
+      {
+        "table": "03/near_costs.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {}
+      },
+      {
+        "table": "03/observation_budget.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {}
+      },
+      {
+        "table": "03/own_model_groups.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {}
+      },
+      {
+        "table": "03/sufficient_mass.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {}
+      },
+      {
+        "table": "03/tiny_prior_checks.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {}
+      },
+      {
+        "table": "04/budget_curves.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {}
+      },
+      {
+        "table": "04/channel_boundaries.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {}
+      },
+      {
+        "table": "04/channel_counterexamples.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {}
+      },
+      {
+        "table": "04/route_disclosure_policy.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {}
+      },
+      {
+        "table": "04/route_filler.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {}
+      },
+      {
+        "table": "05/ceiling.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {}
+      },
+      {
+        "table": "05/completion_decomposition.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {}
+      },
+      {
+        "table": "05/cue_timing.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {}
+      },
+      {
+        "table": "05/hidden_factor.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {}
+      },
+      {
+        "table": "05/inverse_sensitivity.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {}
+      },
+      {
+        "table": "05/mixture_contrast.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {}
+      },
+      {
+        "table": "05/pick_checks.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {}
+      },
+      {
+        "table": "05/pick_matrix.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {}
+      },
+      {
+        "table": "05/strip_checks.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {}
+      },
+      {
+        "table": "05/thresholds.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {}
+      },
+      {
+        "table": "05/two_preparations.csv",
+        "passed": true,
+        "issues": [],
+        "diagnostics": {}
+      }
+    ]
+  },
+  "figure_comparison": [
+    {
+      "path": "reference/01/semantic.png",
+      "pixels_equal": true
+    },
+    {
+      "path": "reference/02/calibration.png",
+      "pixels_equal": true
+    },
+    {
+      "path": "reference/03/asymptotic.png",
+      "pixels_equal": true
+    },
+    {
+      "path": "reference/03/resolution.png",
+      "pixels_equal": true
+    },
+    {
+      "path": "reference/04/budgets.png",
+      "pixels_equal": true
+    },
+    {
+      "path": "reference/04/poisson.png",
+      "pixels_equal": true
+    },
+    {
+      "path": "reference/05/cue.png",
+      "pixels_equal": true
+    },
+    {
+      "path": "reference/05/kinetics.png",
+      "pixels_equal": true
+    },
+    {
+      "path": "reference/05/mixture.png",
+      "pixels_equal": true
+    }
+  ],
+  "coverage": {
+    "rows": 35,
+    "reference_outputs_covered": 54,
+    "records": [
+      {
+        "title": "Words and their binding",
+        "status": "executed",
+        "labels_checked": 2,
+        "headings_checked": 1,
+        "outputs_checked": 2
+      },
+      {
+        "title": "Animal-category uncertainty",
+        "status": "executed",
+        "labels_checked": 4,
+        "headings_checked": 1,
+        "outputs_checked": 4
+      },
+      {
+        "title": "Cost-model membership",
+        "status": "executed",
+        "labels_checked": 1,
+        "headings_checked": 1,
+        "outputs_checked": 2
+      },
+      {
+        "title": "Equal probability, different rates",
+        "status": "executed",
+        "labels_checked": 3,
+        "headings_checked": 1,
+        "outputs_checked": 2
+      },
+      {
+        "title": "Exact and adaptive calibration",
+        "status": "executed",
+        "labels_checked": 2,
+        "headings_checked": 2,
+        "outputs_checked": 4
+      },
+      {
+        "title": "Probability-error amplification",
+        "status": "executed",
+        "labels_checked": 1,
+        "headings_checked": 1,
+        "outputs_checked": 2
+      },
+      {
+        "title": "Optimal additional measurement",
+        "status": "executed",
+        "labels_checked": 1,
+        "headings_checked": 1,
+        "outputs_checked": 5
+      },
+      {
+        "title": "Uncertain initial probability",
+        "status": "executed",
+        "labels_checked": 1,
+        "headings_checked": 2,
+        "outputs_checked": 4
+      },
+      {
+        "title": "Near costs",
+        "status": "executed",
+        "labels_checked": 2,
+        "headings_checked": 1,
+        "outputs_checked": 3
+      },
+      {
+        "title": "Vanishing mass and horizon",
+        "status": "executed",
+        "labels_checked": 3,
+        "headings_checked": 3,
+        "outputs_checked": 7
+      },
+      {
+        "title": "Unresolved cost clusters",
+        "status": "executed",
+        "labels_checked": 1,
+        "headings_checked": 1,
+        "outputs_checked": 2
+      },
+      {
+        "title": "Weighted recovery certificate",
+        "status": "executed",
+        "labels_checked": 1,
+        "headings_checked": 3,
+        "outputs_checked": 4
+      },
+      {
+        "title": "Source coverage",
+        "status": "executed",
+        "labels_checked": 4,
+        "headings_checked": 1,
+        "outputs_checked": 2
+      },
+      {
+        "title": "Equal-information budget reversal",
+        "status": "executed",
+        "labels_checked": 2,
+        "headings_checked": 1,
+        "outputs_checked": 3
+      },
+      {
+        "title": "Informative wrong-source clues",
+        "status": "executed",
+        "labels_checked": 1,
+        "headings_checked": 3,
+        "outputs_checked": 5
+      },
+      {
+        "title": "Continued access and missing state",
+        "status": "executed",
+        "labels_checked": 2,
+        "headings_checked": 1,
+        "outputs_checked": 2
+      },
+      {
+        "title": "Tanh-onset kinetics",
+        "status": "executed",
+        "labels_checked": 4,
+        "headings_checked": 1,
+        "outputs_checked": 4
+      },
+      {
+        "title": "Analytic certificate",
+        "status": "executed",
+        "labels_checked": 3,
+        "headings_checked": 1,
+        "outputs_checked": 2
+      },
+      {
+        "title": "Shared hidden factor",
+        "status": "executed",
+        "labels_checked": 3,
+        "headings_checked": 1,
+        "outputs_checked": 2
+      },
+      {
+        "title": "Three observations",
+        "status": "executed",
+        "labels_checked": 2,
+        "headings_checked": 1,
+        "outputs_checked": 3
+      },
+      {
+        "title": "Cue timing",
+        "status": "executed",
+        "labels_checked": 2,
+        "headings_checked": 1,
+        "outputs_checked": 3
+      },
+      {
+        "title": "Completion ambiguity and shared onset",
+        "status": "executed",
+        "labels_checked": 3,
+        "headings_checked": 1,
+        "outputs_checked": 2
+      },
+      {
+        "title": "Shared-component contrast",
+        "status": "executed",
+        "labels_checked": 2,
+        "headings_checked": 1,
+        "outputs_checked": 3
+      },
+      {
+        "title": "Acquisition and loss identification",
+        "status": "executed",
+        "labels_checked": 2,
+        "headings_checked": 1,
+        "outputs_checked": 2
+      },
+      {
+        "title": "Regular gap at the ceiling",
+        "status": "executed",
+        "labels_checked": 1,
+        "headings_checked": 2,
+        "outputs_checked": 2
+      },
+      {
+        "title": "Equivalent profile labels",
+        "status": "executed",
+        "labels_checked": 1,
+        "headings_checked": 1,
+        "outputs_checked": 1
+      },
+      {
+        "title": "Empirical findings",
+        "status": "excluded with reason",
+        "labels_checked": 3,
+        "headings_checked": 1,
+        "outputs_checked": 0
+      },
+      {
+        "title": "Prospective linguistic experiments",
+        "status": "excluded with reason",
+        "labels_checked": 4,
+        "headings_checked": 1,
+        "outputs_checked": 0
+      },
+      {
+        "title": "Historical spectral and constant-rate benchmarks",
+        "status": "excluded with reason",
+        "labels_checked": 0,
+        "headings_checked": 1,
+        "outputs_checked": 0
+      },
+      {
+        "title": "Affine observation error",
+        "status": "executed",
+        "labels_checked": 2,
+        "headings_checked": 1,
+        "outputs_checked": 3
+      },
+      {
+        "title": "Worked depth certificate",
+        "status": "executed",
+        "labels_checked": 1,
+        "headings_checked": 1,
+        "outputs_checked": 2
+      },
+      {
+        "title": "Completion-response intervals",
+        "status": "executed",
+        "labels_checked": 2,
+        "headings_checked": 1,
+        "outputs_checked": 2
+      },
+      {
+        "title": "Application outcomes",
+        "status": "executed",
+        "labels_checked": 1,
+        "headings_checked": 1,
+        "outputs_checked": 2
+      },
+      {
+        "title": "Editable known-mass calibration",
+        "status": "executed",
+        "labels_checked": 1,
+        "headings_checked": 1,
+        "outputs_checked": 4
+      },
+      {
+        "title": "Experimental stages",
+        "status": "not executed",
+        "labels_checked": 2,
+        "headings_checked": 1,
+        "outputs_checked": 0
+      }
+    ]
+  },
+  "tracked_files_unchanged": true
+}

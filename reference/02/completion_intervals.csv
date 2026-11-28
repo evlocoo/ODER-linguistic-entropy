@@ -1,0 +1,4 @@
+example,response_lower,response_upper,guess_lower,guess_upper,lapse,completion_lower,completion_upper,width,supports_threshold_point7,midpoint_worst_error
+Exact response,0.8,0.8,0.0,0.2,0.0,0.7500000000000001,0.8,0.04999999999999993,True,0.024999999999999967
+Response band,0.78,0.82,0.0,0.2,0.0,0.7250000000000001,0.82,0.09499999999999986,True,0.04749999999999993
+Nondiscriminating,0.8,0.8,0.8,0.8,0.2,0.0,1.0,1.0,False,0.5

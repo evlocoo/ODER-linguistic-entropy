@@ -1,0 +1,3 @@
+sentence,attacker,patient,direction_bit
+The reporter that the senator attacked admitted the error.,senator,reporter,0
+The reporter that attacked the senator admitted the error.,reporter,senator,1

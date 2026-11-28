@@ -1,6 +1,2 @@
-*.ipynb linguist-generated=false
-*.csv text eol=lf
-*.json text eol=lf
+* text=auto eol=lf
 *.png binary
-*.zip binary
-

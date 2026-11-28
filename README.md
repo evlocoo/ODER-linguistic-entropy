@@ -1,99 +1,99 @@
-# ODER Linguistic Entropy: Spectral-Admissibility Verification
+# Linguistic ODER: semantic access
 
-This repository contains theory-side verification materials for **Observer-Dependent Entropy Retrieval in Linguistic Comprehension: A Bounded-Access Theory of Semantic Timing, Reanalysis, and Collapse**.
+What must a processing record retain for a reader to recover the interpretation they need? These five notebooks make the finite constructions in *Linguistic ODER: A Theory of Semantic Access* inspectable: equal processing histories with different animal probabilities, additional measurements that restore a target, finite-resolution ambiguity, continued consultation, and restrictions on explicit mechanisms.
 
-This release focuses on the spectral-admissibility verification artifact. The notebook checks one narrow claim: whether the tanh smooth-access baseline used in linguistic ODER leaves a recoverable inverse-gamma signature under finite resolution.
+Computational companion to Linguistic ODER: A Theory of Semantic Access, version 3.0.0.
 
-The artifact is synthetic and theory-side; it does not report human empirical validation.
+## Run the companion
 
-## Canonical Verification Artifact
+Use Python 3.11. Run these commands from the directory containing requirements.txt. This folder must contain `requirements.txt`, `semantic_access/`, and `notebooks/`. All numerical inputs are supplied as explicit constants or editable notebook inputs. No corpus, participant data, manuscript file, credentials, or external data download is required.
 
-```text
-notebooks/ODER_Linguistic_Spectral_Admissibility_verification_artifact_v1.ipynb
-notebooks/ODER_Linguistic_Spectral_Admissibility_verification_artifact_v1.executed.ipynb
+```console
+python -m venv .venv
 ```
 
-The source notebook reruns the verification. The executed notebook preserves a completed reference run.
+Activate with `.venv\Scripts\Activate.ps1` in Windows PowerShell, or `source .venv/bin/activate` on macOS/Linux. Then run:
 
-## What the Notebook Verifies
-
-The spectral-admissibility notebook tests whether:
-
-- calibrated bounded saturating alternatives can be separated from the tanh smooth-access baseline;
-- the tanh inverse decoder recovers a discriminative gamma profile under finite-resolution noise;
-- adversarial Gompertz foils, calibrated to approach the tanh baseline, become confusable only when they move close to tanh below the declared measurement floor;
-- trajectory-level RMS deviation, not family label alone, governs finite-resolution distinguishability.
-
-## Verification Report
-
-The current executed artifact reports:
-
-| Check | Result | Status |
-| --- | --- | --- |
-| Common saturation calibration | maximum absolute deviation from S(3)=0.95 is 6.22e-15 | PASS |
-| Primary five-class finite-resolution discriminability | min heteroscedastic accuracy at `sigma=0.04` = 0.855 | PASS |
-| Pairwise calibrated-foil discriminability | min tanh-vs-foil accuracy at `sigma=0.04` = 0.940 | PASS |
-| Adversarial Gompertz near-equivalence | max deviation = 0.017; RMS = 0.006; noise floor = 0.040 | PASS |
-| Classifier robustness under near-equivalent adversarial foil | max classifier accuracy = 0.613 | PASS |
-| Trajectory RMS boundary | min accuracy above RMS noise floor = 0.998 | PASS |
-
-The machine-readable report is available at:
-
-```text
-outputs/spectral_verification_report.csv
-outputs/validation_manifest.json
+```console
+python -m pip install -r requirements.txt
+python -m unittest discover -s tests -v
+python run_verification.py --output outputs/check-01
+python run_notebooks.py --run-name run-01
+python compare_reference.py --run outputs/run-01
+python export_html.py --source outputs/run-01/notebooks --output outputs/run-01/html
 ```
 
-## Repository Layout
+Use unused check and run directory names each time. The runner launches a fresh kernel for each notebook using the selected interpreter. It writes notebook copies, figures, CSV tables, and verification records under ignored `outputs/`; it preserves the distributed notebooks. Measured runtimes and the tested environment are recorded in the [verification guide](VERIFICATION.md). No downloads, random sampling, or credentials are needed after dependency installation.
 
-```text
-ODER-linguistic-entropy/
-  README.md
-  notebooks/
-    ODER_Linguistic_Spectral_Admissibility_verification_artifact_v1.ipynb
-    ODER_Linguistic_Spectral_Admissibility_verification_artifact_v1.executed.ipynb
-  outputs/
-    spectral_calibration_summary.csv
-    spectral_noise_scan.csv
-    spectral_pairwise_foil_discriminability.csv
-    spectral_adversarial_classifier_robustness.csv
-    spectral_rms_boundary.csv
-    spectral_verification_report.csv
-    validation_manifest.json
-    figures/
-  archive/
-    v1.2/
-      README.md
-  requirements.txt
-  environment.yml
-  CITATION.cff
-  LICENSE
-```
+For interactive use, start Jupyter with this folder as the kernel working directory, or run the supplied runner. Installing a notebook editor is optional. `build_notebooks.py` is a maintenance command that rebuilds unexecuted notebooks from their narrative source; it is not needed to reproduce the saved results.
 
-## How To Run
+A successful unchanged run reports **508 scientific verification records with zero failures** and **45 reference tables with zero mismatches**. The notebook runner also checks the editable calibration example. These counts describe different checks, not independent experiments. If a command fails, inspect its report before continuing; do not replace reference results to make a mismatch disappear. Edited examples may intentionally differ from the supplied references.
 
-Create a clean environment:
+| Path | Role |
+|---|---|
+| `semantic_access/experiments.py`, `semantic_access/applications.py`, and `semantic_access/gibbs.py` | Stipulated model inputs and fixed calculations; Notebook 2 also has an editable input cell. |
+| `notebooks/` and `html/` | Executed notebooks and offline reading editions supplied with the companion. |
+| `reference/01/` through `reference/05/` | Saved CSV tables and PNG figures for comparison after calculation; never scientific inputs. |
+| `outputs/check-01/verification.json` | Fresh independent scientific checks. |
+| `outputs/run-01/01/` through `outputs/run-01/05/` | Fresh tables, figures, and per-notebook verification records. |
+| `outputs/run-01/notebooks/` and `outputs/run-01/html/` | Executed copies and HTML generated by the commands above. |
+| `outputs/run-01/execution.json` and `outputs/run-01/reference_comparison.json` | Kernel execution and table-comparison reports, both inside the run folder. |
+| `reports/` | Scientific verification records, execution and rendering checks, reference comparisons, and source-to-output coverage. |
 
-```bash
-pip install -r requirements.txt
-```
+## Choose a notebook
 
-Then open:
+Start with **Semantic access and retained distinctions** for the core construction, or choose a route below. Each notebook runs independently. HTML editions hide code and display the saved calculations. Download the entire companion folder to read them offline; equations use the included MathJax asset.
 
-```text
-notebooks/ODER_Linguistic_Spectral_Admissibility_verification_artifact_v1.ipynb
-```
+| Your question | Starting information | Route and output |
+|---|---|---|
+| Does a processing history determine a semantic probability? | Candidates, costs, preparation family, target, and clock | Notebooks 1–3: preservation, semantic calibration, or a resolution bound |
+| What do timed semantic responses reveal? | Response opportunities, scoring, and response-map constraints | Notebook 2: completion intervals; Notebook 3: a conditional measurement-to-depth budget |
+| Can further consultation restore the relation? | Retained content, source location, permitted probes, and budget | Notebook 4: coverage or answer accuracy |
+| Which observer relations survive transformation? | Measurement operators, paired observations, and uncertainty | [Separate empirical companion](https://doi.org/10.5281/zenodo.22348751): preservation analyses |
 
-Run all cells from the top. The notebook writes verification CSVs, figures, and a manifest into `oder_spectral_outputs/` unless `ODER_SPECTRAL_OUTPUT_ROOT` is set.
+Within the Gibbs route, whole-level targets can use the finite-horizon certificate under its positive-mass-floor assumptions. Mixed-level targets require semantic calibration, whose results assume known costs, clock, and total level masses. Uncertain masses must remain part of the uncertainty analysis. Each route requires its own stated assumptions. Notebook 3 includes an executable **Apply this to your own model** example that checks eligibility.
 
-## Scope
+| Notebook and HTML | Question | Declared inputs | Main outputs |
+|---|---|---|---|
+| [1. Semantic access](notebooks/01_Semantic_Access.ipynb) · [HTML](html/01_Semantic_Access.html) | Which distinctions survive the record? | Relative clauses; five interpretation candidates; two positive priors | Binding, animal probabilities, grouped depth, membership and closure comparisons |
+| [2. Calibration](notebooks/02_Calibration_and_Measurement.ipynb) · [HTML](html/02_Calibration_and_Measurement.html) | Which observations restore the target, and when? | Known cost masses; exact and bounded-error probabilities | Sampling matrix, recovered allocations, error bounds, optimal times |
+| [3. Resolution](notebooks/03_Resolution_and_Recovery.ipynb) · [HTML](html/03_Resolution_and_Recovery.html) | When can nearly equal records conceal different answers? | Near costs, vanishing priors, clusters, a positive mass floor | Exact gaps, rigorous bounds, asymptotics, recovery certificate |
+| [4. Continued consultation](notebooks/04_Continued_Consultation.ipynb) · [HTML](html/04_Continued_Consultation.html) | What can another source probe recover? | Finite route fibers; recognized hits; route-blind clues | Budget reversal, discovery versus accuracy, exact policy recursion |
+| [5. Mechanisms](notebooks/05_Analytic_and_Mechanism_Constructions.ipynb) · [HTML](html/05_Analytic_and_Mechanism_Constructions.html) | What do analytic and dynamic restrictions add? | Gibbs costs, rational interpolation data, kinetic and cue parameters | Pick determinant, ODE comparisons, convolution, shared-component tests |
 
-This repository supports the theory-side spectral-admissibility analysis. It does not provide human-subject validation of linguistic ODER.
+## Apply the calculations
 
-The older v1.2 exploratory and benchmarking notebooks are preserved as prior computational materials under `archive/v1.2/`. They are not the canonical verification artifact for this theory-side release.
+### Apply this to your own model
 
-## License
+Notebook 2's [editable calibration example](html/02_Calibration_and_Measurement.html#Apply-this-to-your-own-calibration-model) exposes eight candidates, their costs and priors, target membership, and four observation times in a short input cell. Change those inputs in the [notebook](notebooks/02_Calibration_and_Measurement.ipynb), then run the next cell to inspect mixed levels, synthetic observations, recovered allocations, and the reconstructed trajectory. Notebook 3 separately demonstrates whole-level certificate eligibility.
 
-MIT License. See `LICENSE`.
+The reusable APIs accept declared model inputs; `experiments.py` and `applications.py` reproduce the manuscript's fixed examples:
 
+| API | Input scope and output |
+|---|---|
+| `evaluate(prior, costs, target, times, kappa)`; `cost_levels(costs, target)` | General finite positive-prior Gibbs calculations and cost grouping |
+| `recover_synthetic_target(costs, prior, target, times, evaluation_times, kappa)` | General exact synthetic calibration with known level masses; returns observations, sampling matrix, allocations, and direct/reconstructed trajectories |
+| `invert_calibration(costs, masses, mixed, times, observations, pure_allocations, kappa)` | Level-based inverse with supplied exact masses and one distinct time per mixed level |
+| `eligible_certificate(costs, target, alpha, L, h, eD, kappa)` | Checks whole-level eligibility; `eD` is the pairwise depth-history discrepancy |
+| `depth_error(...)`; `completion_interval(...)` | Declared affine uncertainty budget and response intervals with fixed lapse and nonnegative discrimination |
+| `pick_exact()` | Only the manuscript's fixed three-node rational Pick construction; not an arbitrary-data interpolation checker |
 
+## Coverage and evidence
+
+The [coverage map](reports/source_to_computation_map.csv) connects manuscript labels to exact notebook headings, output files, and explicit scope exclusions. Paths in its `outputs` column are relative to the companion root; a `reference/` path has a freshly computed counterpart under `outputs/<run>/`. Report-only checks are identified explicitly. General proofs remain in the paper. Finite grids illustrate declared domains; rigorous bounds and exact symbolic comparisons are identified separately. Measurement examples cover affine observation error, two depth-certificate budgets, completion intervals, and distinct feasible-family outcomes.
+
+The [verification guide](VERIFICATION.md) gives tolerances, case counts, execution evidence, and independent comparisons. [Reference results](reference/) contain generated figures and tables; these are comparison targets, never calculation inputs. The [verification report](reports/verification.json) contains individual checks and numerical residuals.
+
+The [empirical companion](https://doi.org/10.5281/zenodo.22348751) reports the separately versioned ERP and SPR analyses. This theory companion uses stipulated examples and contains no participant data. Prospective role-binding and access experiments remain protocols. [Earlier linguistic ODER releases](https://github.com/evlocoo/ODER-linguistic-entropy/releases) retain the historical spectral and constant-rate benchmarks.
+
+### Protocol guidance
+
+The manuscript's section “Experimental stages: from qualified records to prospective tests” and table “Experimental stages for linguistic access studies” distinguish three evidentiary tasks: **Tier 0A** qualifies archives by establishing which identities, trials, timing, calibration, and preprocessing records support the intended comparisons; **Tier 0B** analyzes qualified records for specified relations, uncertainty, controls, and alternatives; **Tier 1** tests fixed predictions prospectively, with calibration separated from evaluation. These are evidentiary stages, not importance rankings. Prospective studies can begin directly when their required inputs are independently established. This is methodological guidance, not an executed computation or a claim of human-data validation.
+
+For a prospective human study, consult the manuscript's table “Claims and comparisons in the role-binding protocol.” It distinguishes return versus masked retention, target-bearing content versus a matched display control, early versus late access under an acquisition–loss model, and constrained mechanism predictions under a common observation model. Those comparisons determine which human-study claim is supported. The computational notebooks supply finite constructions; they do not implement or validate that prospective experiment.
+
+## Citation and license
+
+Author: Evlondo Cooper III. Cite *Linguistic ODER: A Theory of Semantic Access* and this computational companion, version 3.0.0, with the revision used for reproduction. A public link for the current theory paper will be added when available.
+
+Code, notebooks, and constructed results use the [MIT license](LICENSE), following the existing companion's licensing. Bundled MathJax retains its [Apache 2.0 notice](assets/MathJax-LICENSE.txt). The manuscript PDF and TeX are outside this package.

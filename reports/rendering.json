@@ -1,0 +1,65 @@
+{
+  "browser": "Microsoft Edge, headless Chromium",
+  "network": "HTTP and HTTPS blocked",
+  "viewport": [
+    1280,
+    950
+  ],
+  "records": [
+    {
+      "file": "01_Semantic_Access.html",
+      "equations": 21,
+      "math_errors": 0,
+      "figures": 1,
+      "tables": 5,
+      "network_requests": [],
+      "javascript_errors": [],
+      "page_overflow": false,
+      "broken_local_links": []
+    },
+    {
+      "file": "02_Calibration_and_Measurement.html",
+      "equations": 51,
+      "math_errors": 0,
+      "figures": 1,
+      "tables": 12,
+      "network_requests": [],
+      "javascript_errors": [],
+      "page_overflow": false,
+      "broken_local_links": []
+    },
+    {
+      "file": "03_Resolution_and_Recovery.html",
+      "equations": 93,
+      "math_errors": 0,
+      "figures": 2,
+      "tables": 13,
+      "network_requests": [],
+      "javascript_errors": [],
+      "page_overflow": false,
+      "broken_local_links": []
+    },
+    {
+      "file": "04_Continued_Consultation.html",
+      "equations": 33,
+      "math_errors": 0,
+      "figures": 2,
+      "tables": 5,
+      "network_requests": [],
+      "javascript_errors": [],
+      "page_overflow": false,
+      "broken_local_links": []
+    },
+    {
+      "file": "05_Analytic_and_Mechanism_Constructions.html",
+      "equations": 55,
+      "math_errors": 0,
+      "figures": 3,
+      "tables": 11,
+      "network_requests": [],
+      "javascript_errors": [],
+      "page_overflow": false,
+      "broken_local_links": []
+    }
+  ]
+}

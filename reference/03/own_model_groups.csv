@@ -1,0 +1,7 @@
+target,cost,candidates,mixed,route,target_error_bound
+cat only,0.0,cat,False,Whole-level certificate,0.00032040532995617545
+cat only,1.0,"rat, car",False,Whole-level certificate,0.00032040532995617545
+cat only,2.0,"cow, cup",False,Whole-level certificate,0.00032040532995617545
+animal,0.0,cat,False,Semantic calibration with known level masses,
+animal,1.0,"rat, car",True,Semantic calibration with known level masses,
+animal,2.0,"cow, cup",True,Semantic calibration with known level masses,

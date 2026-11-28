@@ -1,0 +1,5 @@
+outcome,example,conclusion
+Certified conclusion,"F in [.725,.82]",Every feasible F is at least .7
+Separated witnesses,F=.725 and F=.82,No single estimate has uniform error .02
+Empty family,g=.8; lapse=.2; p=.7,Observation and response model are incompatible
+Unresolved,Depth certificate about .03091,Bound does not establish .001 accuracy; no impossibility follows
